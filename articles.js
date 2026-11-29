@@ -3896,6 +3896,32 @@ const ARTICLES = [
       { label: "Sleep Foundation「Catathrenia」", url: "https://www.sleepfoundation.org/sleep-disorders/catathrenia" },
       { label: "AASM「Catathrenia can be successfully treated with CPAP, reports new study」", url: "https://aasm.org/new-study-in-the-journal-sleep-finds-that-catathrenia-can-be-successfully-treated-with-cpap/" }
     ]
+  },
+  {
+    title: "子どもの居眠りや「集中できない」、実はADHDではなくナルコレプシーかもしれません",
+    date: "2026-11-29",
+    conclusion: "子どものナルコレプシーは強い眠気が落ち着きのなさや注意力散漫として出やすく、ADHDと誤診されたり、カタプレキシーが顔のチックと見逃されたりすることがあります。",
+    body: "子どもがやたらと眠そうにしていたり、ぼーっとして集中できなかったりすると、「ADHDかも」と思われがちです。でも実はその正体、ナルコレプシーという睡眠の病気かもしれません。ナルコレプシーは本来、強い眠気と「カタプレキシー」という急に力が抜ける発作が特徴ですが、子どもの場合は眠気が落ち着きのなさやイライラとして出やすく、行動の問題と誤解されやすいんです。さらにカタプレキシーも、体全体ではなく顔だけに出ることが多く、最大80%の子どもで「ただのチック」のように見えてしまうとされています。発症は10〜30歳ごろに多いとされ、ちょうど学校生活が忙しくなる思春期前後と重なるため、「寝不足のせい」「やる気がないだけ」で済まされてしまうことも少なくありません。お子さんの眠気や表情の変化が気になるときは、一度小児の睡眠を診ている専門医に相談してみるのも良いかもしれません。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:子どものナルコレプシーをめぐる基礎データ</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">最大80%</span>
+            <span class="stat-label">小児のカタプレキシーが体ではなく顔だけに現れ、「チック」のように見える割合(報告された範囲)</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">10〜30歳</span>
+            <span class="stat-label">ナルコレプシーの発症が多いとされる年齢の目安</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Sleep Foundation「Narcolepsy Symptoms」;Mayo Clinic「Narcolepsy - Symptoms and causes」</p>
+      </div>
+    `,
+    sources: [
+      { label: "Sleep Foundation「Narcolepsy Symptoms」", url: "https://www.sleepfoundation.org/narcolepsy/symptoms" },
+      { label: "Mayo Clinic「Narcolepsy - Symptoms and causes」", url: "https://www.mayoclinic.org/diseases-conditions/narcolepsy/symptoms-causes/syc-20375497" }
+    ]
   }
 ];
 
