@@ -3922,6 +3922,32 @@ const ARTICLES = [
       { label: "Sleep Foundation「Narcolepsy Symptoms」", url: "https://www.sleepfoundation.org/narcolepsy/symptoms" },
       { label: "Mayo Clinic「Narcolepsy - Symptoms and causes」", url: "https://www.mayoclinic.org/diseases-conditions/narcolepsy/symptoms-causes/syc-20375497" }
     ]
+  },
+  {
+    title: "朝起きたら片目がぼやける、それって無呼吸が関係する視神経の病気かもしれません",
+    date: "2026-11-30",
+    conclusion: "虚血性視神経症(NAION)という朝起きて片目が見えにくくなる病気は、睡眠時無呼吸がある人ほど発症リスクが高いと報告されています。",
+    body: "朝起きたら片方の目だけぼやけて見えにくい、そんな経験はありませんか。それ、「虚血性視神経症(NAION)」という、視神経の血の巡りが滞って起こる病気かもしれません。50代以降に多く、痛みはないのに視野の一部が欠けたり視力が落ちたりし、片目だけに起こることがほとんどです。実はこのNAION、睡眠時無呼吸との関連が繰り返し報告されているんです。米国睡眠医学会の専門誌に載ったレビューでは、NAIONを発症した人のうち無呼吸を抱えていた割合は一般よりかなり高いとされ、2019年の台湾の大規模追跡調査でも、無呼吸がある人はNAIONの発症リスクが約1.7倍高いという結果が出ています。背景には、無呼吸による夜間の酸素不足や血圧の急な変動が視神経の血流を不安定にすることが関係しているとみられています。朝、片目の見え方に違和感を覚えたら、眼科の受診と合わせて無呼吸の検査も考えてみる価値がありそうです。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:NAION(虚血性視神経症)と睡眠時無呼吸の関連</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">4.9倍</span>
+            <span class="stat-label">NAION患者が無呼吸を合併しているリスク(一般集団との比較、ある前向き研究より)</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">1.66倍</span>
+            <span class="stat-label">無呼吸がある人がNAIONを発症するリスク(台湾の大規模追跡調査、2019年、95%信頼区間1.08〜2.55)</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Journal of Clinical Sleep Medicine「Obstructive Sleep Apnea and Nonarteritic Anterior Ischemic Optic Neuropathy」;Acta Ophthalmologica「Nonarteritic anterior ischaemic optic neuropathy and its association with obstructive sleep apnoea」(2019年)</p>
+      </div>
+    `,
+    sources: [
+      { label: "Journal of Clinical Sleep Medicine「Obstructive Sleep Apnea and Nonarteritic Anterior Ischemic Optic Neuropathy: Evidence for an Association」", url: "https://pubmed.ncbi.nlm.nih.gov/23772197/" },
+      { label: "Acta Ophthalmologica「Nonarteritic anterior ischaemic optic neuropathy and its association with obstructive sleep apnoea: a health insurance database study」", url: "https://pubmed.ncbi.nlm.nih.gov/30171667/" }
+    ]
   }
 ];
 
