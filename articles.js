@@ -3948,6 +3948,48 @@ const ARTICLES = [
       { label: "Journal of Clinical Sleep Medicine「Obstructive Sleep Apnea and Nonarteritic Anterior Ischemic Optic Neuropathy: Evidence for an Association」", url: "https://pubmed.ncbi.nlm.nih.gov/23772197/" },
       { label: "Acta Ophthalmologica「Nonarteritic anterior ischaemic optic neuropathy and its association with obstructive sleep apnoea: a health insurance database study」", url: "https://pubmed.ncbi.nlm.nih.gov/30171667/" }
     ]
+  },
+  {
+    title: "眠れない夜が続くのは「結果」じゃなく「原因」、不眠症が心臓病を引き起こすかもしれません",
+    date: "2026-12-01",
+    conclusion: "不眠症は心臓病の単なる結果ではなく原因である可能性が高いと2026年のレビューで指摘され、不眠の症状が増えるほど心血管リスクも段階的に上がるとされています。",
+    body: "「眠れないのはストレスのせい」と思われがちですが、実は順番が逆で、不眠症そのものが心臓病を引き起こしている可能性があるんです。2026年に学術誌Journal of Sleep Researchに載ったレビューでは、遺伝情報を使った解析も含めて検証し、不眠は高血圧や心筋梗塞、脳卒中のリスクを一貫して高める「原因」らしいと結論づけました。ある大規模な追跡調査では、不眠の症状が1つだけの人で心血管病を発症した割合が約7%だったのに対し、症状が3つ重なる人では約18%まで上がっていたそうです。別の2023年のメタ解析でも、不眠症のある人は心筋梗塞になるリスクがない人の約1.7倍という結果が出ています。ただしこのレビュー、治療すれば本当にリスクが下がるのかはまだはっきり証明されていないとも指摘しているんです。「眠れないだけ」と軽く見ず、長引く不眠は専門医に相談してみる価値がありそうです。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:不眠の症状の数と心血管病を発症した人の割合(大規模追跡調査)</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">不眠症状<br><span class="bar-sub">1つ</span></span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:39%"></span></span>
+            <span class="bar-value">約7%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">不眠症状<br><span class="bar-sub">3つ</span></span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:100%"></span></span>
+            <span class="bar-value">約18%</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Pengo MF, et al. J Sleep Res. 2026;35(4):e70299(レビュー内で紹介された追跡調査、調整ハザード比1.07〜1.18)</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:不眠症と心筋梗塞の発症リスク(2023年メタ解析)</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">1.69倍</span>
+            <span class="stat-label">不眠症のある人が心筋梗塞を発症するリスク(不眠症のない人との比較、95%信頼区間1.41〜2.02)</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">1.56倍</span>
+            <span class="stat-label">睡眠時間が5時間以下の人が心筋梗塞を発症するリスク(7〜8時間睡眠の人との比較)</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Dean YE, et al. Clin Cardiol. 2023;46(4):376-385</p>
+      </div>
+    `,
+    sources: [
+      { label: "Pengo MF, et al. 「Insomnia and Cardiovascular Disease: Untangling a Complex Relationship」 Journal of Sleep Research. 2026;35(4):e70299.", url: "https://pubmed.ncbi.nlm.nih.gov/41656501/" },
+      { label: "Dean YE, et al. 「Association between insomnia and the incidence of myocardial infarction: A systematic review and meta-analysis」 Clinical Cardiology. 2023;46(4):376-385.", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10106668/" }
+    ]
   }
 ];
 
