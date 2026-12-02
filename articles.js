@@ -3990,6 +3990,48 @@ const ARTICLES = [
       { label: "Pengo MF, et al. 「Insomnia and Cardiovascular Disease: Untangling a Complex Relationship」 Journal of Sleep Research. 2026;35(4):e70299.", url: "https://pubmed.ncbi.nlm.nih.gov/41656501/" },
       { label: "Dean YE, et al. 「Association between insomnia and the incidence of myocardial infarction: A systematic review and meta-analysis」 Clinical Cardiology. 2023;46(4):376-385.", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10106668/" }
     ]
+  },
+  {
+    title: "更年期の「眠れない」と「ほてり」、実は一緒に治すプログラムがあるって知っていますか",
+    date: "2026-12-02",
+    conclusion: "更年期特有の不眠とホットフラッシュは、更年期向けに調整した認知行動療法(CBT-MI)で同時に軽くできる可能性が、2026年の無作為化パイロット試験で示されました。",
+    body: "更年期になると、夜中に何度も「ほてり(ホットフラッシュ)」で目が覚めて、そのまま眠れなくなってしまう人が少なくありません。実はこの「ほてりのせいで眠れない」というパターンに合わせて、不眠症の認知行動療法(CBT-I)を更年期向けにアレンジしたプログラムがあるんです。米国テキサス大学医学部などのチームが、不眠とほてりを抱える更年期の女性43人を対象に行った無作為化試験では、8週間で4回、専門家と面談するこのプログラムを受けたグループのほうが、不眠の重症度スコアが平均10.2点下がり、対照群の6.2点より大きく改善したそうです。ほてりが生活に与える影響や、眠りへの自信を示すスコアも同様に改善していました。ただ効果は3か月ほどで弱まる傾向もみられ、研究チームもまだ小規模な試験段階だと述べています。「年だから仕方ない」と諦めず、婦人科や睡眠外来に相談してみる価値はありそうです。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:更年期向け不眠プログラム(CBT-MI)と更年期教育のみ(対照群)の比較(治療直後)</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">CBT-MI<br><span class="bar-sub">更年期向け不眠プログラム</span></span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:100%"></span></span>
+            <span class="bar-value">10.2点改善</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">対照群<br><span class="bar-sub">更年期教育のみ</span></span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:61%"></span></span>
+            <span class="bar-value">6.2点改善</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:不眠重症度指数(ISI)の治療前後の変化量(点数が大きいほど改善)。Arentson-Lantz EJ, et al. Menopause. 2026(オンライン先行公開)</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:この試験の概要</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">43人</span>
+            <span class="stat-label">試験に参加した、不眠とほてりを抱える更年期の女性の人数(平均53.6歳)</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">8週・4回</span>
+            <span class="stat-label">CBT-MIプログラムの面談回数と期間(1回50分)</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:The Menopause Society「Cognitive-Behavioral Therapy Shows Promise Managing Menopausal Insomnia and Hot Flashes」(2026年5月)</p>
+      </div>
+    `,
+    sources: [
+      { label: "The Menopause Society「Cognitive-Behavioral Therapy Shows Promise Managing Menopausal Insomnia and Hot Flashes」", url: "https://menopause.org/?p=5912" },
+      { label: "Arentson-Lantz EJ, et al. 「Cognitive Behavioral Therapy for Menopausal Insomnia in Perimenopausal and Postmenopausal Women: A Pilot Randomized Controlled Trial」 Menopause. 2026", url: "https://menopause.org/wp-content/uploads/press-release/MENO-D-25-00387.pdf" }
+    ]
   }
 ];
 
