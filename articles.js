@@ -4032,6 +4032,71 @@ const ARTICLES = [
       { label: "The Menopause Society「Cognitive-Behavioral Therapy Shows Promise Managing Menopausal Insomnia and Hot Flashes」", url: "https://menopause.org/?p=5912" },
       { label: "Arentson-Lantz EJ, et al. 「Cognitive Behavioral Therapy for Menopausal Insomnia in Perimenopausal and Postmenopausal Women: A Pilot Randomized Controlled Trial」 Menopause. 2026", url: "https://menopause.org/wp-content/uploads/press-release/MENO-D-25-00387.pdf" }
     ]
+  },
+  {
+    title: "脱力発作のないナルコレプシー2型、実は新しいオレキシンの薬が効くかもしれません",
+    date: "2026-12-03",
+    conclusion: "カタプレキシー(脱力発作)を伴わない「ナルコレプシー2型」にも、新しいオレキシン受容体作動薬アリキサオレクストンが効果を示したと、第2相試験の結果が報告されました。",
+    body: "ナルコレプシーには、脱力発作(カタプレキシー)を伴う1型と、伴わない2型があります。1型は脳内でオレキシンをつくる神経がほぼ失われていますが、2型はオレキシン量が正常に近いことも多く、なぜ強い眠気が出るのか実はよくわかっていません。オレキシンを補う新薬「オレキシン受容体作動薬」は、てっきり1型向きだと思われていました。ところが米アルカーミズ社の第2相試験「Vibrance-2」で、2型の患者93人に新薬アリキサオレクストンを8週間投与したところ、14mgと18mgの群で、覚醒を保てる時間を測る検査(MWT)と日中の眠気の強さ(ESS)が、プラセボ群より統計的に意味のある差で改善したそうです。重い副作用も目立ちませんでした。まだ予備的な第2相の結果ですが、「脱力発作がないから大したことない」と思われがちな2型にも、効く薬が育ってきているのは心強いニュースかもしれません。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:ナルコレプシー1型と2型の違い</p>
+        <div class="viz-table-wrap">
+          <table class="viz-table">
+            <thead>
+              <tr><th></th><th>1型(カタプレキシーあり)</th><th>2型(カタプレキシーなし)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>脱力発作</td><td>あり</td><td>なし</td></tr>
+              <tr><td>オレキシン(ヒポクレチン)量</td><td>大きく低下</td><td>正常に近いことが多い</td></tr>
+              <tr><td>ナルコレプシー全体に占める割合</td><td>64〜86%程度</td><td>14〜36%程度</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="viz-note">出典:Sleep Foundation「Are There Different Types of Narcolepsy?」</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:Vibrance-2試験(第2相)の結果、プラセボ群との比較</p>
+        <div class="viz-table-wrap">
+          <table class="viz-table">
+            <thead>
+              <tr><th>用量</th><th>MWT(覚醒維持検査)</th><th>ESS(眠気の強さ)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>10mg</td><td>有意差なし</td><td>有意差なし</td></tr>
+              <tr><td>14mg</td><td class="num">p=0.049(有意)</td><td>有意差なし</td></tr>
+              <tr><td>18mg</td><td class="num">p=0.047(有意)</td><td class="num">p=0.046(有意)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="viz-note">出典:Alkermes「Alkermes Presents Detailed Positive Results from Vibrance-2 Phase 2 Study of Alixorexton in Adults with Narcolepsy Type 2 at SLEEP 2026」</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:試験の概要</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">93人</span>
+            <span class="stat-label">試験に参加したナルコレプシー2型の患者数</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">8週間</span>
+            <span class="stat-label">アリキサオレクストンを1日1回投与した期間</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">約6分</span>
+            <span class="stat-label">投与前の平均的な覚醒維持時間(MWT)の目安</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">約17点</span>
+            <span class="stat-label">投与前の平均的な日中の眠気スコア(ESS)の目安</span>
+          </div>
+        </div>
+      </div>
+    `,
+    sources: [
+      { label: "Sleep Foundation「Are There Different Types of Narcolepsy?」", url: "https://www.sleepfoundation.org/narcolepsy/what-narcolepsy/are-there-different-types-narcolepsy" },
+      { label: "Alkermes「Alkermes Presents Detailed Positive Results from Vibrance-2 Phase 2 Study of Alixorexton in Adults with Narcolepsy Type 2 at SLEEP 2026」", url: "https://investor.alkermes.com/news-releases/news-release-details/alkermes-presents-detailed-positive-results-vibrance-2-phase-2" }
+    ]
   }
 ];
 
