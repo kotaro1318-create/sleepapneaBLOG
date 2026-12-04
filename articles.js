@@ -4097,6 +4097,65 @@ const ARTICLES = [
       { label: "Sleep Foundation「Are There Different Types of Narcolepsy?」", url: "https://www.sleepfoundation.org/narcolepsy/what-narcolepsy/are-there-different-types-narcolepsy" },
       { label: "Alkermes「Alkermes Presents Detailed Positive Results from Vibrance-2 Phase 2 Study of Alixorexton in Adults with Narcolepsy Type 2 at SLEEP 2026」", url: "https://investor.alkermes.com/news-releases/news-release-details/alkermes-presents-detailed-positive-results-vibrance-2-phase-2" }
     ]
+  },
+  {
+    title: "CPAPとは逆に、口の中を「吸う」ことで気道を広げる治療器があるって知っていますか",
+    date: "2026-12-04",
+    conclusion: "空気を送り込むCPAPとは逆に、口の中を陰圧にして舌を引き出す「iNAP」という治療器で、中等度から重度の無呼吸患者の52%に効果が見られました。",
+    body: "CPAP治療は鼻や顔にマスクを密着させ、空気を送り込んで気道を広げる仕組みです。効果は折り紙付きですが、「マスクをつけて眠るのがどうしても苦手」「息苦しくて落ち着かない」と感じる人もいます。そんな人向けに、仕組みが真逆の治療器があるのをご存じでしょうか。「iNAP」という装置は、口に含んだマウスピース部分を小さなポンプにつなぎ、口の中の空気を吸い出して陰圧をつくることで、舌や軟口蓋を自然に前方へ引き出し、気道を広げます。2024年に発表された多施設共同研究では、中等度から重度の無呼吸がある患者63人のうち52%で、無呼吸・低呼吸の回数が半分以下に減るという基準を満たしたそうです。副作用も口の中の乾燥や刺激といった軽いものがほとんどでした。CPAPがどうしても合わないと感じている人は、こうした選択肢もあることを念頭に、一度主治医に相談してみるとよさそうです。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">表:CPAPとiNAPの仕組みの違い</p>
+        <div class="viz-table-wrap">
+          <table class="viz-table">
+            <thead>
+              <tr><th></th><th>CPAP</th><th>iNAP</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>圧力の向き</td><td>陽圧(空気を送り込む)</td><td>陰圧(口の中の空気を吸い出す)</td></tr>
+              <tr><td>装着部位</td><td>鼻・顔のマスク</td><td>口に含むマウスピース</td></tr>
+              <tr><td>気道が広がる仕組み</td><td>圧力で気道を押し広げる</td><td>舌・軟口蓋を前方に引き出す</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:多施設共同研究での改善率(Sher基準の達成)</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">Sher基準を達成<br><span class="bar-sub">AHIが50%以上減少かつ治療後AHI20以下</span></span>
+            <span class="bar-track"><span class="bar-fill" style="width:52%"></span></span>
+            <span class="bar-value">52%</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Nilius G, et al. Sleep Med. 2024;119:139-146(中等度〜重度の無呼吸患者63人が解析対象、95%信頼区間40〜64%、p&lt;0.001)</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:研究の概要</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">130人</span>
+            <span class="stat-label">試験に登録された患者数</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">63人</span>
+            <span class="stat-label">主要評価項目の解析対象になった患者数</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">28日後</span>
+            <span class="stat-label">再検査でも効果が持続していた期間</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">AHI 15〜55</span>
+            <span class="stat-label">試験の対象となった重症度の範囲</span>
+          </div>
+        </div>
+      </div>
+    `,
+    sources: [
+      { label: "Nilius G, et al. “Multi-center safety and efficacy study of a negative-pressure intraoral device in obstructive sleep apnea.” Sleep Med. 2024;119:139-146.", url: "https://pubmed.ncbi.nlm.nih.gov/38678757/" },
+      { label: "U.S. FDA 510(k) Clearance Letter K220907「iNAP Sleep Therapy System」(Somnics, Inc.)", url: "https://www.accessdata.fda.gov/cdrh_docs/pdf22/K220907.pdf" }
+    ]
   }
 ];
 
