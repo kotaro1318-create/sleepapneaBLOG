@@ -4156,6 +4156,40 @@ const ARTICLES = [
       { label: "Nilius G, et al. “Multi-center safety and efficacy study of a negative-pressure intraoral device in obstructive sleep apnea.” Sleep Med. 2024;119:139-146.", url: "https://pubmed.ncbi.nlm.nih.gov/38678757/" },
       { label: "U.S. FDA 510(k) Clearance Letter K220907「iNAP Sleep Therapy System」(Somnics, Inc.)", url: "https://www.accessdata.fda.gov/cdrh_docs/pdf22/K220907.pdf" }
     ]
+  },
+  {
+    title: "CPAP治療を始めたら、閉塞型とは別の「中枢性」の無呼吸が現れることがあるって知っていますか",
+    date: "2026-12-05",
+    conclusion: "CPAP治療を始めた人の一部に、閉塞型とは別の「中枢性」の無呼吸が新たに現れることがあり、多くは8週間ほどで自然に治まるとされています。",
+    body: "CPAP治療は鼻や顔のマスクから空気を送り込み、閉塞した気道を広げて無呼吸を防ぐ治療法です。ところが、CPAPを使い始めてから今度は脳の呼吸中枢の調節がうまく働かず、呼吸そのものが一時的に止まる「中枢性無呼吸」が新たに顔を出すことがあるんです。かつては「複雑型睡眠無呼吸」、今は「治療時出現中枢性無呼吸」と呼ばれています。米国で1286人のOSA患者を調べた研究では、CPAP導入時に84人、つまり6.5%にこの中枢性無呼吸が見られましたが、多くは8週間ほどで自然に治まり、長く続いたのは1.5%程度だったと報告されています。2025年12月にAASMが発表した新しい診療指針でも、CPAPだけでは安定しない中枢性無呼吸にはバックアップ機能付きの機器を使うことが提案されました。CPAPを始めてしばらく息苦しさを感じても多くは一時的なものですが、長引くようなら再検査も含めて主治医に相談してみるとよさそうです。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:CPAP導入時に現れる中枢性無呼吸(TECSA)の経過</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">1286人</span>
+            <span class="stat-label">CPAP導入時の経過を調べたOSA患者数</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">84人(6.5%)</span>
+            <span class="stat-label">初回タイトレーション中に中枢性無呼吸が確認された人数</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">8週間</span>
+            <span class="stat-label">多くの中枢性無呼吸が自然に治まるまでの期間</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">1.5%</span>
+            <span class="stat-label">長期的に持続した中枢性無呼吸の割合</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Javaheri S, Smith J, Chung E. J Clin Sleep Med. 2009;5(3):205-211(OSA患者1286人を対象とした後ろ向き研究);AASM診療指針. J Clin Sleep Med. 2025;21(12):2181-2191</p>
+      </div>
+    `,
+    sources: [
+      { label: "Javaheri S, Smith J, Chung E. “The prevalence and natural history of complex sleep apnea.” J Clin Sleep Med. 2009;5(3):205-211.", url: "https://pubmed.ncbi.nlm.nih.gov/19960639/" },
+      { label: "Badr MS, Khayat RN, et al. “Treatment of central sleep apnea in adults: an American Academy of Sleep Medicine clinical practice guideline.” J Clin Sleep Med. 2025;21(12):2181-2191.", url: "https://doi.org/10.5664/jcsm.11858" }
+    ]
   }
 ];
 
