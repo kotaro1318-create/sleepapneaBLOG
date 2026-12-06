@@ -4190,6 +4190,46 @@ const ARTICLES = [
       { label: "Javaheri S, Smith J, Chung E. “The prevalence and natural history of complex sleep apnea.” J Clin Sleep Med. 2009;5(3):205-211.", url: "https://pubmed.ncbi.nlm.nih.gov/19960639/" },
       { label: "Badr MS, Khayat RN, et al. “Treatment of central sleep apnea in adults: an American Academy of Sleep Medicine clinical practice guideline.” J Clin Sleep Med. 2025;21(12):2181-2191.", url: "https://doi.org/10.5664/jcsm.11858" }
     ]
+  },
+  {
+    title: "むずむず脚症候群を治療しないと、実はパーキンソン病のリスクも上がるかもしれません",
+    date: "2026-12-06",
+    conclusion: "むずむず脚症候群の人は将来パーキンソン病を発症しやすく、治療薬で症状を抑えている人ほどそのリスクが低い傾向が報告されています。",
+    body: "むずむず脚症候群(RLS)は、夜になると脚にじっとしていられないような不快感が出てくる神経の病気です。たかが脚のムズムズと思われがちですが、韓国の国民健康保険データを使った研究では、RLSのある人9,919人を最長15年追跡したところ、パーキンソン病を発症した人の割合はRLSのない人では1.0%だったのに対し、RLSのある人では1.6%と高くなっていました。さらに注目したいのは治療との関係です。RLSの薬として長く使われてきたドパミン作動薬で治療を受けていた人は発症率が0.5%にとどまったのに対し、治療を受けていなかった人では2.1%まで上がっていたと報告されています。研究者たちは、ドパミン神経とは別の仕組みが関わっている可能性も指摘していて、原因と結果が証明されたわけではありません。それでも脚の違和感を「よくあること」と放置せず、気になる症状が続くなら医療機関で相談してみるとよさそうです。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:パーキンソン病の発症率(追跡最長15年、韓国の全国保険データ)</p>
+        <div class="viz-bars">
+          <p class="bar-group-label">RLSの有無別</p>
+          <div class="bar-row">
+            <span class="bar-label">RLSなし(対照群)</span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:47.6%"></span></span>
+            <span class="bar-value">1.0%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">RLSあり</span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:76.2%"></span></span>
+            <span class="bar-value">1.6%</span>
+          </div>
+          <p class="bar-group-label">RLSの治療の有無別</p>
+          <div class="bar-row">
+            <span class="bar-label">ドパミン作動薬で治療</span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:23.8%"></span></span>
+            <span class="bar-value">0.5%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">未治療</span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:100%"></span></span>
+            <span class="bar-value">2.1%</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Bang M, et al. JAMA Netw Open. 2025;8(10):e2535759(韓国の全国健康保険データ、RLS患者9,919人を対照群と比較した後ろ向きコホート研究)</p>
+      </div>
+    `,
+    sources: [
+      { label: "Bang M, Park D, Kim JH, Kim HS. “Risk of Parkinson Disease Among Patients With Restless Leg Syndrome.” JAMA Netw Open. 2025;8(10):e2535759.", url: "https://pubmed.ncbi.nlm.nih.gov/41051773/" },
+      { label: "American Academy of Sleep Medicine. “Restless legs syndrome linked to higher risk of Parkinson's disease.” SleepEducation.org", url: "https://sleepeducation.org/restless-legs-syndrome-linked-to-higher-risk-of-parkinsons-disease/" }
+    ]
   }
 ];
 
