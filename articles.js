@@ -4230,6 +4230,52 @@ const ARTICLES = [
       { label: "Bang M, Park D, Kim JH, Kim HS. “Risk of Parkinson Disease Among Patients With Restless Leg Syndrome.” JAMA Netw Open. 2025;8(10):e2535759.", url: "https://pubmed.ncbi.nlm.nih.gov/41051773/" },
       { label: "American Academy of Sleep Medicine. “Restless legs syndrome linked to higher risk of Parkinson's disease.” SleepEducation.org", url: "https://sleepeducation.org/restless-legs-syndrome-linked-to-higher-risk-of-parkinsons-disease/" }
     ]
+  },
+  {
+    title: "CPAPをつける時間、「あと1時間」延ばすだけで死亡リスクが下がるかもしれません",
+    date: "2026-12-07",
+    conclusion: "フランスの3万人超のCPAP使用者を追跡した研究で、使用時間が1時間長くなるごとに死亡リスクが13%下がるという関係が報告されました。",
+    body: "CPAPは「毎晩何時間つけるか」で効果が変わると言われますが、その関係を3万人超のデータで具体的に示した報告があります。2026年のヨーロッパ呼吸器学会(ERS)で発表されたフランスの研究では、2018〜2020年にCPAP治療を始めた成人を、クラウド接続の装置から届く実際の使用時間とともに追跡しました。その結果、1晩あたりの使用時間が1時間長くなるごとに、全死亡のリスクが13%下がるという関係がみられたんです。さらに、使用時間が1晩2時間以上だと死亡リスクが下がり、4時間以上になると死亡と心臓・血管の重い合併症の両方でリスクが下がる傾向もあったそうです。あくまで観察研究なので「使うほど必ず長生きする」と言い切れるわけではありませんが、装着時間を少しでも延ばす工夫は無駄ではないかもしれません。マスクが合わないなどの悩みがあれば、我慢せずかかりつけの医療機関に相談してみましょう。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:CPAP使用時間別の全死亡ハザード比(フランスのCPAP使用者31,700人超、2時間未満/夜を基準)</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">2時間未満/夜<br><span class="bar-sub">基準群</span></span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:100%"></span></span>
+            <span class="bar-value">1.00</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">2〜4時間/夜</span>
+            <span class="bar-track"><span class="bar-fill" style="width:54%"></span></span>
+            <span class="bar-value">0.54</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">4〜5時間/夜</span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:36%"></span></span>
+            <span class="bar-value">0.36</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:ERS Congress 2026(フランス・SNDSデータベースとクラウド接続CPAP機器の使用記録を連結した後ろ向き解析、2時間未満/夜を基準とした全死亡ハザード比)</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:研究の基礎データ</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">31,700人超</span>
+            <span class="stat-label">2018〜2020年にCPAP治療を開始したフランスの成人患者数</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">13%低下</span>
+            <span class="stat-label">CPAP使用時間が1時間長くなるごとの全死亡リスクの低下</span>
+          </div>
+        </div>
+      </div>
+    `,
+    sources: [
+      { label: "The American Journal of Managed Care「Higher CPAP Adherence Linked With Lower Mortality Risk in OSA」", url: "https://www.ajmc.com/view/higher-cpap-adherence-linked-with-lower-mortality-risk-in-osa" },
+      { label: "Respiratory Therapy「CPAP Adherence Tied With Reductions in Mortality, Major Cardiovascular Events, Study Finds」", url: "https://respiratory-therapy.com/?p=185709" }
+    ]
   }
 ];
 
