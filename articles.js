@@ -4276,6 +4276,32 @@ const ARTICLES = [
       { label: "The American Journal of Managed Care「Higher CPAP Adherence Linked With Lower Mortality Risk in OSA」", url: "https://www.ajmc.com/view/higher-cpap-adherence-linked-with-lower-mortality-risk-in-osa" },
       { label: "Respiratory Therapy「CPAP Adherence Tied With Reductions in Mortality, Major Cardiovascular Events, Study Finds」", url: "https://respiratory-therapy.com/?p=185709" }
     ]
+  },
+  {
+    title: "ただの入院のはずが、実は無呼吸まで一緒に見つかる時代になったかもしれません",
+    date: "2026-12-08",
+    conclusion: "米国睡眠医学会は2025年12月、入院中の成人に無呼吸のスクリーニングとCPAP治療の開始を勧める初のガイドラインを発表しました。",
+    body: "風邪やけが、心臓の病気など、無呼吸とは関係なさそうな理由で入院したときも、実は無呼吸が見つかることが少なくないんです。入院中の成人を調べた研究では、中等度から重度の無呼吸を持つ人の割合は対象集団によって25〜77%にもなり、しかもその多くが診断されていないことが分かっています。これを受けて米国睡眠医学会(AASM)は2025年12月、入院患者の無呼吸について初めての診療ガイドラインを発表しました。リスクが高い人には入院中にスクリーニングを行い、新たに見つかった、または治療を受けていない中等度〜重度の無呼吸には、入院中からCPAPなどのPAP治療を始めることを勧めています。すでにCPAPを使っている人は、入院中も基本的に継続した方がいいとされているんです。まだ根拠の強さは「弱い」段階ですが、入院中にいびきや日中の眠気が気になったら、遠慮せずスタッフに伝えてみるのもいいかもしれません。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:入院中の成人における中等度〜重度の無呼吸の有病率</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">25〜77%</span>
+            <span class="stat-label">医療目的で入院した成人のうち、中等度〜重度の無呼吸があると推定される割合(対象集団により差あり)</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">2025年12月</span>
+            <span class="stat-label">AASMが入院患者の無呼吸に関する初めての診療ガイドラインを発表した時期</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:American Academy of Sleep Medicine「New guideline establishes clinical recommendations for sleep apnea in hospitalized adults」(Journal of Clinical Sleep Medicine, 2025年12月号掲載のガイドラインに基づく)</p>
+      </div>
+    `,
+    sources: [
+      { label: "American Academy of Sleep Medicine「New guideline establishes clinical recommendations for sleep apnea in hospitalized adults」", url: "https://aasm.org/new-guideline-establishes-clinical-recommendations-for-sleep-apnea-in-hospitalized-adults/" },
+      { label: "PubMed「Evaluation and management of obstructive sleep apnea in adults hospitalized for medical care: an American Academy of Sleep Medicine clinical practice guideline」", url: "https://pubmed.ncbi.nlm.nih.gov/40838698/" }
+    ]
   }
 ];
 
