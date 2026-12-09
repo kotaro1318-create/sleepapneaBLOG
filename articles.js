@@ -4302,6 +4302,32 @@ const ARTICLES = [
       { label: "American Academy of Sleep Medicine「New guideline establishes clinical recommendations for sleep apnea in hospitalized adults」", url: "https://aasm.org/new-guideline-establishes-clinical-recommendations-for-sleep-apnea-in-hospitalized-adults/" },
       { label: "PubMed「Evaluation and management of obstructive sleep apnea in adults hospitalized for medical care: an American Academy of Sleep Medicine clinical practice guideline」", url: "https://pubmed.ncbi.nlm.nih.gov/40838698/" }
     ]
+  },
+  {
+    title: "不眠症の薬をもう飲んでいる人、実は後からCBT-Iを足すと楽になるかもしれません",
+    date: "2026-12-09",
+    conclusion: "不眠症の薬だけの人はCBT-Iを追加すると効果が高まる一方、CBT-Iだけの人が薬を追加してもあまり意味がないと、AASMの新しい診療指針が示しています。",
+    body: "不眠症の治療というと、「お薬とカウンセリング、両方やれば鬼に金棒」と思いがちですよね。でも2026年に発表されたAASM(米国睡眠医学会)の新しい診療指針は、ちょっと意外な結論を示しています。すでに不眠症の薬だけで治療している人は、CBT-I(不眠症のための認知行動療法)を追加すると、薬だけより効果が高まる可能性があるとされました。一方で、すでにCBT-Iに取り組んでいる人が薬を追加しても、効果はほとんど変わらず、むしろ副作用などの不利益が利益を上回ると判断されたんです。つまり「足し算」は順番しだいということなんですね。根拠の確実性はまだ「低い」段階ですが、薬だけでなんとなく不眠と付き合ってきた人にとっては、CBT-Iを試してみる理由になりそうです。CBT-Iは睡眠外来や心理士のいる医療機関で受けられることが増えてきているので、薬だけで足踏みしている人は一度相談してみる価値があるかもしれません。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:AASM新指針(2026年)が示す不眠症の「治療の足し算」</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">追加を提案</span>
+            <span class="stat-label">すでに薬だけで治療中の人が、CBT-Iを追加する場合(条件付き推奨・エビデンスの確実性は低)</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">追加しないよう提案</span>
+            <span class="stat-label">すでにCBT-Iだけで治療中の人が、薬を追加する場合(効果はごくわずかで、不利益が利益を上回ると判断・エビデンスの確実性は低)</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:American Academy of Sleep Medicine「Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline」(Journal of Clinical Sleep Medicine, 2026年)</p>
+      </div>
+    `,
+    sources: [
+      { label: "PMC「Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline」", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13076838/" },
+      { label: "EurekAlert(AASM発)「New guideline provides recommendations on combining treatments for chronic insomnia」", url: "https://www.eurekalert.org/news-releases/1125197" }
+    ]
   }
 ];
 
