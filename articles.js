@@ -4328,6 +4328,58 @@ const ARTICLES = [
       { label: "PMC「Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline」", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13076838/" },
       { label: "EurekAlert(AASM発)「New guideline provides recommendations on combining treatments for chronic insomnia」", url: "https://www.eurekalert.org/news-releases/1125197" }
     ]
+  },
+  {
+    title: "なかなか治らない歯周病、実は無呼吸が隠れているかもしれません",
+    date: "2026-12-10",
+    conclusion: "睡眠時無呼吸のある人は歯周炎を抱えているリスクが約2倍高く、特に軽度〜中等度のOSAで関連が強いことが複数のメタ解析で示されています。",
+    body: "歯科で「歯周病ですね」と言われたとき、まさか睡眠の話だとは思いませんよね。でも近年のメタ解析では、睡眠時無呼吸症候群(OSA)のある人は、ない人に比べて歯周炎を抱えているリスクがおよそ2倍高いという結果が繰り返し報告されているんです。しかもおもしろいことに、この関連は軽度〜中等度のOSAでとくに強く、重度になるとむしろ統計的な差がはっきりしなくなるという報告もあります。理由はまだ完全には分かっていませんが、口呼吸による乾燥や、無呼吸にともなう炎症反応が歯ぐきに影響しているのではないかと考えられています。もちろん歯周病の原因は歯垢や歯石が中心で、OSAだけで説明できるものではありません。ただ、歯科検診でなかなか歯周病が改善しないときや、歯科医からいびきを指摘されたときは、睡眠そのものにも目を向けてみる価値がありそうです。CPAP治療で無呼吸を整えることが、口の中の健康を守る一助になるかもしれません。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:OSAの重症度別 歯周炎を抱えるオッズ比</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">OSAなし<br><span class="bar-sub">基準</span></span>
+            <span class="bar-track"><span class="bar-fill" style="width:39.8%"></span></span>
+            <span class="bar-value">1.00倍</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">重度OSA<br><span class="bar-sub">有意差なし</span></span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:62.9%"></span></span>
+            <span class="bar-value">1.58倍</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">OSA全体<br><span class="bar-sub">重症度問わず</span></span>
+            <span class="bar-track"><span class="bar-fill" style="width:86.5%"></span></span>
+            <span class="bar-value">2.17倍</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">軽度〜中等度OSA<br><span class="bar-sub">最も関連が強い</span></span>
+            <span class="bar-track"><span class="bar-fill" style="width:100%"></span></span>
+            <span class="bar-value">2.51倍</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Khodadadi SS, et al. J Clin Exp Dent. 2022;14(4):e359-e365(歯周炎を抱えるオッズ比のメタ解析)</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:別のメタ解析(2024年)でも同様の関連</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">2.46倍</span>
+            <span class="stat-label">OSAのある人が歯周炎を抱えるオッズ比(10件の研究・計88,040人を統合)</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">88,040人</span>
+            <span class="stat-label">このメタ解析に統合された参加者の総数</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Portelli M, et al. Dentistry Journal. 2024;12(8):236</p>
+      </div>
+    `,
+    sources: [
+      { label: "Khodadadi SS, Khodadadi SS, Zamani M. 「Is periodontitis associated with obstructive sleep apnea? A systematic review and meta-analysis」J Clin Exp Dent. 2022;14(4):e359-e365", url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9000382/" },
+      { label: "Portelli M, et al. 「Correlations between Obstructive Sleep Apnea Syndrome and Periodontitis: A Systematic Review and Meta-Analysis」Dentistry Journal. 2024;12(8):236", url: "https://www.mdpi.com/2304-6767/12/8/236" }
+    ]
   }
 ];
 
