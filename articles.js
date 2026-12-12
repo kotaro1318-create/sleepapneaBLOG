@@ -4422,6 +4422,49 @@ const ARTICLES = [
       { label: "Nohynek H, et al. 「AS03 Adjuvanted AH1N1 Vaccine Associated with an Abrupt Increase in the Incidence of Childhood Narcolepsy in Finland」PLoS ONE. 2012;7(3):e33536", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3314666" },
       { label: "ECDC「New Swedish registry study confirms increased risk narcolepsy children and adolescents」", url: "https://www.ecdc.europa.eu/en/news-events/new-swedish-registry-study-confirms-increased-risk-narcolepsy-children-and-adolescents" }
     ]
+  },
+  {
+    title: "原因不明の耳鳴り、実は睡眠時無呼吸症候群が関係しているかもしれません",
+    date: "2026-12-12",
+    conclusion: "睡眠時無呼吸症候群の人は耳鳴りを抱えるリスクが高く、特に重症例でその関連が強いことが複数の研究で示されています。",
+    body: "「キーン」とか「ジー」といった耳鳴りに悩んでいる人、実はその背景に睡眠時無呼吸症候群が隠れていることがあるんです。2024年に発表されたメタ解析では、8件の研究をまとめた結果、無呼吸がある人は耳鳴りを抱えるリスクが約1.65倍高いことが分かり、特に重症の無呼吸ではこの関連がより強く出ていました。ただ、2025年に韓国で行われた大規模な住民調査では、耳鳴りと直接結びついているのは無呼吸そのものではなく、無呼吸に伴って進む聴力低下の方だという結果も出ていて、仕組みはまだはっきりしていません。眠っている間に呼吸が止まるたびに血液中の酸素が繰り返し下がり、内耳の繊細な細胞がダメージを受けやすくなるのではないかと考えられています。耳鳴りがなかなか治らず、いびきや日中の強い眠気も気になるなら、耳鼻科だけでなく睡眠外来を訪ねてCPAP治療の相談もしてみる価値があるかもしれません。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:耳鳴りを抱えるリスク(2024年メタ解析、8件の観察研究の統合)</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">無呼吸なし<br><span class="bar-sub">基準</span></span>
+            <span class="bar-track"><span class="bar-fill" style="width:40%"></span></span>
+            <span class="bar-value">1.00倍</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">無呼吸あり<br><span class="bar-sub">オッズ比</span></span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:66%"></span></span>
+            <span class="bar-value">1.65倍</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Gao J, et al. Ear Nose Throat J. 2024(95%信頼区間1.14-2.39、重症例ではより強い関連)</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">表:2つの研究が示した「耳鳴りの引き金」の違い</p>
+        <div class="viz-table-wrap">
+          <table class="viz-table">
+            <thead>
+              <tr><th>研究</th><th>対象</th><th>示された関連</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Gao, et al. 2024</td><td>8件の研究のメタ解析</td><td>無呼吸そのものと耳鳴りに関連あり</td></tr>
+              <tr><td>韓国全国コホート 2025</td><td>韓国の住民代表サンプル</td><td>耳鳴りと直接関連するのは聴力低下の方</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="viz-note">出典:J Clin Med. 2025;14(21):7492(プロペンシティスコアマッチングを用いた韓国の全国コホート研究)</p>
+      </div>
+    `,
+    sources: [
+      { label: "Gao J, Tan P, Liu Y, Chen S, Liu J. 「Association Between Sleep Apnea and Tinnitus: A Meta-Analysis」Ear Nose Throat J. 2024", url: "https://pubmed.ncbi.nlm.nih.gov/38321723/" },
+      { label: "「Exploring a Possible Link Between Tinnitus and the Risk of Obstructive Sleep Apnea—A National Population-Based Cohort Study Using Propensity Score Matching Analysis」J Clin Med. 2025;14(21):7492", url: "https://www.mdpi.com/2077-0383/14/21/7492" }
+    ]
   }
 ];
 
