@@ -4465,6 +4465,49 @@ const ARTICLES = [
       { label: "Gao J, Tan P, Liu Y, Chen S, Liu J. 「Association Between Sleep Apnea and Tinnitus: A Meta-Analysis」Ear Nose Throat J. 2024", url: "https://pubmed.ncbi.nlm.nih.gov/38321723/" },
       { label: "「Exploring a Possible Link Between Tinnitus and the Risk of Obstructive Sleep Apnea—A National Population-Based Cohort Study Using Propensity Score Matching Analysis」J Clin Med. 2025;14(21):7492", url: "https://www.mdpi.com/2077-0383/14/21/7492" }
     ]
+  },
+  {
+    title: "CPAPがなかなか続かない人に、実は「遠隔モニタリング」が効くかもしれません",
+    date: "2026-12-13",
+    conclusion: "CPAPの遠隔モニタリングは、すでに順調に使えている人には効果が薄く、使い始めに苦戦している人ほど続けやすくなる効果が大きいかもしれません。",
+    body: "CPAPを使い始めても、なかなか続けられない…という経験、ありませんか?実は「遠隔モニタリング」が効くかどうかは、人によって差があるようなんです。2024年のオランダの研究では、すでに順調に使えていた重症無呼吸の患者さんにモニタリングを追加しても、1年後の使用時間は1晩6時間43分と6時間49分でほとんど差がありませんでした。一方、同じ年のイタリアの研究では、使い始めに苦戦していた37人に、3か月の通常ケアのあと6か月間遠隔フォローアップを行うと、平均使用時間が1晩3.2時間から5.2時間へと大きく伸び、その効果は12か月後も続いていたんです。つまり遠隔モニタリングは、順調な人にはあまり意味がなく、続けられず悩んでいる人こそ助けになるのかもしれません。もしCPAPが続かず悩んでいるなら、遠隔サポートの仕組みがあるか、一度主治医や医療機関に相談してみる価値があるかもしれません。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:使い始めに苦戦していた患者での、遠隔フォローアップ前後のCPAP使用時間(イタリアの研究)</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">フォローアップ前<br><span class="bar-sub">通常ケア3か月</span></span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:61.5%"></span></span>
+            <span class="bar-value">3.2時間/晩</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">フォローアップ後<br><span class="bar-sub">遠隔支援6か月</span></span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:100%"></span></span>
+            <span class="bar-value">5.2時間/晩</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Schisano G, et al. J Telemed Telecare. 2024(患者37人、p<0.0001、効果は12か月後も持続)</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">表:対象患者の違いによる、遠隔モニタリングの効果の違い</p>
+        <div class="viz-table-wrap">
+          <table class="viz-table">
+            <thead>
+              <tr><th>研究</th><th>対象患者</th><th>1年後の使用時間</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>オランダ(2024年)</td><td>すでに順調に使えていた重症無呼吸の患者</td><td>6時間43分 vs 6時間49分(差なし)</td></tr>
+              <tr><td>イタリア(2024年)</td><td>使い始めに苦戦していた患者</td><td>3.2時間→5.2時間(大幅改善)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="viz-note">出典:van der Kleij S, et al. Sleep Breath. 2024(ランダム化比較試験、重症OSA患者、p=0.59)</p>
+      </div>
+    `,
+    sources: [
+      { label: "Schisano G, et al. 「Distance follow-up by a remote medical care centre improves adherence to CPAP in patients with obstructive sleep apnoea over the short and long term」J Telemed Telecare. 2024", url: "https://pubmed.ncbi.nlm.nih.gov/38532732/" },
+      { label: "van der Kleij S, de Backer I, Hanraets B, Verbraecken J, Asin J. 「Effectiveness of remote monitoring in improving CPAP compliance and the impact of preexisting organisation of standard care: a randomised controlled trial」Sleep Breath. 2024", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11303419/" }
+    ]
   }
 ];
 
