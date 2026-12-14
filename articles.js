@@ -4508,6 +4508,47 @@ const ARTICLES = [
       { label: "Schisano G, et al. 「Distance follow-up by a remote medical care centre improves adherence to CPAP in patients with obstructive sleep apnoea over the short and long term」J Telemed Telecare. 2024", url: "https://pubmed.ncbi.nlm.nih.gov/38532732/" },
       { label: "van der Kleij S, de Backer I, Hanraets B, Verbraecken J, Asin J. 「Effectiveness of remote monitoring in improving CPAP compliance and the impact of preexisting organisation of standard care: a randomised controlled trial」Sleep Breath. 2024", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11303419/" }
     ]
+  },
+  {
+    title: "てんかんの発作、実は睡眠時無呼吸を治療すると減らせるかもしれません",
+    date: "2026-12-14",
+    conclusion: "てんかんのある人が睡眠時無呼吸をCPAPで治療し続けると、1年後に発作が半分以下に減る割合が大きく高まることが分かっています。",
+    body: "てんかんの薬を真面目に飲んでいるのに発作が減らない…そんな人の中に、実は睡眠時無呼吸症候群(OSA)が隠れているケースが少なくないんです。てんかん患者の30〜40%は薬だけでは発作をコントロールしきれないと言われていますが、見過ごされがちなのがOSAとの関係。クリーブランドクリニックが197人のてんかん患者を調べたところ、約6割にOSAが併発していました。さらに、そのうちCPAPをきちんと使い続けた人では、1年後に発作が半分以下に減った人が63%にのぼった一方、使わなかった人では14%にとどまったんです。呼吸が止まるたびに脳が酸素不足や浅い覚醒を繰り返すことが、発作の起こりやすさに関係しているのではと考えられています。「発作とは別の話」と思われがちな睡眠の問題ですが、薬の調整だけで行き詰まっているなら、一度いびきや呼吸の止まりを医師に伝えてみる価値はありそうです。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:対象となった、てんかん患者197人の内訳</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">197人</span>
+            <span class="stat-label">調査対象となったてんかん患者の総数</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">122人(62%)</span>
+            <span class="stat-label">睡眠時無呼吸(OSA)を併発していた患者数</span>
+          </div>
+        </div>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:1年後に発作が50%以上減少した患者の割合</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">CPAP使用群</span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:100%"></span></span>
+            <span class="bar-value">63%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">CPAP非使用群</span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:22.2%"></span></span>
+            <span class="bar-value">14%</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Somboon T, et al. American Epilepsy Society 第71回年次集会発表(2017年)、クリーブランドクリニック神経内科チーム</p>
+      </div>
+    `,
+    sources: [
+      { label: "Cleveland Clinic「Treating Sleep Apnea Improves Long-Term Seizure Control in People With Epilepsy」", url: "https://consultqd.clevelandclinic.org/treating-sleep-apnea-improves-long-term-seizure-control-in-people-with-epilepsy/" },
+      { label: "American Epilepsy Society「Obstructive Sleep Apnea Overlooked in People with Epilepsy」Press Release (2017)", url: "https://aesnet.org/about/aes-press-room/press-releases/obstructive-sleep-apnea-overlooked-in-people-with-epilepsy" }
+    ]
   }
 ];
 
