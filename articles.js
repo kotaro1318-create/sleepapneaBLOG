@@ -4549,6 +4549,59 @@ const ARTICLES = [
       { label: "Cleveland Clinic「Treating Sleep Apnea Improves Long-Term Seizure Control in People With Epilepsy」", url: "https://consultqd.clevelandclinic.org/treating-sleep-apnea-improves-long-term-seizure-control-in-people-with-epilepsy/" },
       { label: "American Epilepsy Society「Obstructive Sleep Apnea Overlooked in People with Epilepsy」Press Release (2017)", url: "https://aesnet.org/about/aes-press-room/press-releases/obstructive-sleep-apnea-overlooked-in-people-with-epilepsy" }
     ]
+  },
+  {
+    title: "夜中にふらついて転んだその一回、実は睡眠薬が関係しているかもしれません",
+    date: "2026-12-15",
+    conclusion: "高齢者が不眠症治療でベンゾジアゼピン系やZ系の睡眠薬を使うと、股関節骨折のリスクがそれぞれ約1.5倍・1.9倍に高まるとされています。",
+    body: "夜中にトイレで起きたときにふらついて転んでしまった――高齢の方からよく聞く話ですが、実はその背景に睡眠薬が関わっていることがあるんです。2017年のメタ分析では、ベンゾジアゼピン系の睡眠薬を使う高齢者は股関節骨折のリスクが約1.5倍、Z系と呼ばれる新しいタイプでも約1.9倍に高まると報告されました。筋肉の緊張をゆるめる作用や、夜中に残る眠気・ふらつきが転倒につながるためと考えられています。しかも使い始めたばかりの時期はこの影響が特に出やすく、どちらもリスクが2.4倍前後まで跳ね上がっていたそうです。米国老年医学会のビアーズ基準でも、65歳以上にはこうした睡眠薬をできるだけ避けるよう注意が促されています。「眠れないなら薬で」と安易に考えず、以前紹介したCBT-Iのような方法も選択肢に入れつつ、睡眠外来で自分に合った対策を相談してみると、思わぬケガを防ぐことにつながるかもしれません。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:睡眠薬の種類別・股関節骨折リスク(メタ分析、相対リスク)</p>
+        <div class="viz-bars">
+          <p class="bar-group-label">ベンゾジアゼピン系</p>
+          <div class="bar-row">
+            <span class="bar-label">通常の使用<br><span class="bar-sub">全使用期間</span></span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:63.3%"></span></span>
+            <span class="bar-value">1.52倍</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">使い始め<br><span class="bar-sub">短期使用時</span></span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:100%"></span></span>
+            <span class="bar-value">2.40倍</span>
+          </div>
+          <p class="bar-group-label">Z系(非ベンゾジアゼピン系)</p>
+          <div class="bar-row">
+            <span class="bar-label">通常の使用<br><span class="bar-sub">全使用期間</span></span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:79.2%"></span></span>
+            <span class="bar-value">1.90倍</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">使い始め<br><span class="bar-sub">短期使用時</span></span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:99.6%"></span></span>
+            <span class="bar-value">2.39倍</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Donnelly K, et al. PLoS ONE. 2017;12(4):e0174730(睡眠薬非使用者を基準とした統合相対リスク)</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:高齢者の睡眠薬リスクをめぐる基礎データ</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">65歳以上</span>
+            <span class="stat-label">米国老年医学会のビアーズ基準が、ベンゾジアゼピン系・Z系睡眠薬への注意を促す対象年齢</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">4週間未満</span>
+            <span class="stat-label">Sleep Foundationが勧める、睡眠薬を使う場合の目安の使用期間</span>
+          </div>
+        </div>
+      </div>
+    `,
+    sources: [
+      { label: "Donnelly K, Bracchi R, Hewitt J, Routledge PA, Carter B. 「Benzodiazepines, Z-drugs and the risk of hip fracture: A systematic review and meta-analysis」PLoS ONE. 2017;12(4):e0174730", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5407557/" },
+      { label: "Sleep Foundation「How to Use Sleep Medications Safely」", url: "https://www.sleepfoundation.org/sleep-aids/how-to-use-sleep-medications-safely" }
+    ]
   }
 ];
 
