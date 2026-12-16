@@ -4602,6 +4602,47 @@ const ARTICLES = [
       { label: "Donnelly K, Bracchi R, Hewitt J, Routledge PA, Carter B. 「Benzodiazepines, Z-drugs and the risk of hip fracture: A systematic review and meta-analysis」PLoS ONE. 2017;12(4):e0174730", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5407557/" },
       { label: "Sleep Foundation「How to Use Sleep Medications Safely」", url: "https://www.sleepfoundation.org/sleep-aids/how-to-use-sleep-medications-safely" }
     ]
+  },
+  {
+    title: "ナルコレプシーの人、実は体重も増えやすいって知っていますか",
+    date: "2026-12-16",
+    conclusion: "ナルコレプシーのある人は肥満や糖尿病のリスクが高く、海外の調査では患者の4人に1人近くが摂食障害の基準を満たしていたと報告されています。",
+    body: "居眠り発作で知られるナルコレプシーですが、実は体重の増えやすさとも関係が深いことが分かっています。Sleep Foundationによると、ナルコレプシーのある人は肥満や糖尿病といった代謝性の病気になるリスクが一般より高く、覚醒を保つ脳内物質「オレキシン」を作る神経が失われることが、体重や活動量に影響している可能性があるとされています。食べる量が特別多いわけではないのに体重が増えやすいのが不思議なところですが、さらに踏み込んだ報告もあります。米国睡眠医学会が紹介した研究では、情動脱力発作(カタプレキシー)を伴うナルコレプシー患者を調べたところ、23.3%が摂食障害の診断基準を満たしていた一方、比較対象の健康な人では0%だったそうです。過食やむちゃ食いの衝動も、見過ごせない特徴のひとつかもしれません。日中の眠気だけでなく体重の変化も気になる人は、睡眠専門の医療機関で一度相談してみると良さそうです。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:カタプレキシーを伴うナルコレプシー患者における摂食障害の診断基準を満たした割合</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">ナルコレプシー+<br><span class="bar-sub">カタプレキシー患者</span></span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:100%"></span></span>
+            <span class="bar-value">23.3%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">健康な<br><span class="bar-sub">対照群</span></span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:0%"></span></span>
+            <span class="bar-value">0%</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Journal Sleep誌掲載の研究(AASM紹介記事より)</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:ナルコレプシーと代謝リスクの基礎データ</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">肥満・糖尿病</span>
+            <span class="stat-label">ナルコレプシーのある人がより高いリスクを抱えるとされる代謝性の病気(Sleep Foundation)</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">オレキシン神経</span>
+            <span class="stat-label">覚醒維持に関わり、失われることで体重や活動量にも影響しうるとされる脳内の神経</span>
+          </div>
+        </div>
+      </div>
+    `,
+    sources: [
+      { label: "Sleep Foundation「Narcolepsy Symptoms」", url: "https://www.sleepfoundation.org/narcolepsy/symptoms" },
+      { label: "American Academy of Sleep Medicine「New study in the journal Sleep finds a high prevalence of eating disorders in narcoleptics」", url: "https://aasm.org/new-study-in-the-journal-sleep-finds-a-high-prevalence-of-eating-disorders-in-narcoleptics/" }
+    ]
   }
 ];
 
