@@ -4643,6 +4643,62 @@ const ARTICLES = [
       { label: "Sleep Foundation「Narcolepsy Symptoms」", url: "https://www.sleepfoundation.org/narcolepsy/symptoms" },
       { label: "American Academy of Sleep Medicine「New study in the journal Sleep finds a high prevalence of eating disorders in narcoleptics」", url: "https://aasm.org/new-study-in-the-journal-sleep-finds-a-high-prevalence-of-eating-disorders-in-narcoleptics/" }
     ]
+  },
+  {
+    title: "CPAPをちゃんと使っているのに眠い、それって「残存眠気」かもしれません",
+    date: "2026-12-17",
+    conclusion: "CPAPをきちんと使い続けても日中の眠気が残る人には、眠気を抑える薬を併用する治療法があり、臨床試験でその効果が確認されています。",
+    body: "CPAPをきちんと毎晩使っているのに、日中の眠気がどうしても取れない…そんな経験はありませんか?実はこれ、珍しいことではなく、CPAP治療を続けている人の9〜22%に「残存眠気」と呼ばれる症状が残ると報告されているんです。マスクの使い方や装着時間に問題がなくても、脳の覚醒を保つ仕組み自体が影響を受けている場合があるからだと考えられています。こうしたケースに向けて開発されたのが、覚醒を助ける飲み薬です。代表的な薬の臨床試験では、12週間の服用で日中の眠気を測る指標が、偽薬を飲んだグループに比べてはっきり改善したことが確認されました。ただし、この薬はCPAPの代わりになるものではなく、あくまで併用が前提なんです。「薬さえ飲めばマスクはもういらない」と考えるのは早計で、無呼吸そのものの治療は続ける必要があります。眠気が残っている人は、自己判断で諦めずに、睡眠専門の医療機関に一度相談してみる価値がありそうです。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:CPAP治療における「残存眠気」の基礎データ</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">9〜22%</span>
+            <span class="stat-label">CPAP治療を続けている人のうち、日中の眠気が残る「残存眠気」がみられる割合の報告</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">476人</span>
+            <span class="stat-label">眠気を抑える薬の効果を調べた12週間の臨床試験(TONES 3)に参加した患者数</span>
+          </div>
+        </div>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:維持覚醒検査(MWT)で平均睡眠潜時20分以上を達成した割合(投与12週時点)</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">偽薬<br><span class="bar-sub">プラセボ群</span></span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:35.6%"></span></span>
+            <span class="bar-value">23.4%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">37.5mg</span>
+            <span class="bar-track"><span class="bar-fill" style="width:51.8%"></span></span>
+            <span class="bar-value">34.0%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">75mg</span>
+            <span class="bar-track"><span class="bar-fill" style="width:81.6%"></span></span>
+            <span class="bar-value">53.6%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">150mg</span>
+            <span class="bar-track"><span class="bar-fill" style="width:95.1%"></span></span>
+            <span class="bar-value">62.5%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">300mg</span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:100%"></span></span>
+            <span class="bar-value">65.7%</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Schweitzer PK, et al. Am J Respir Crit Care Med. 2019;199(11):1421-1431(TONES 3試験、1日1回投与)</p>
+      </div>
+    `,
+    sources: [
+      { label: "Schweitzer PK et al. “Solriamfetol for Excessive Sleepiness in Obstructive Sleep Apnea (TONES 3). A Randomized Controlled Trial.” Am J Respir Crit Care Med. 2019;199(11):1421-1431.", url: "https://pubmed.ncbi.nlm.nih.gov/30521757/" },
+      { label: "Mayo Clinic「Solriamfetol (Oral Route) - Proper Use」", url: "https://www.mayoclinic.org/drugs-supplements/solriamfetol-oral-route/proper-use/drg-20458456" }
+    ]
   }
 ];
 
