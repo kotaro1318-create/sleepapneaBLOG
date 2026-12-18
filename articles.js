@@ -4699,6 +4699,47 @@ const ARTICLES = [
       { label: "Schweitzer PK et al. “Solriamfetol for Excessive Sleepiness in Obstructive Sleep Apnea (TONES 3). A Randomized Controlled Trial.” Am J Respir Crit Care Med. 2019;199(11):1421-1431.", url: "https://pubmed.ncbi.nlm.nih.gov/30521757/" },
       { label: "Mayo Clinic「Solriamfetol (Oral Route) - Proper Use」", url: "https://www.mayoclinic.org/drugs-supplements/solriamfetol-oral-route/proper-use/drg-20458456" }
     ]
+  },
+  {
+    title: "CPAPでしっかり治療しているのに、実は体重が増えることがあるって知っていますか",
+    date: "2026-12-18",
+    conclusion: "CPAP治療を6か月間続けた臨床試験では、使用時間が長い人ほど体重がわずかに増える傾向が確認されています。",
+    body: "CPAPは無呼吸を治す機械のはずなのに、実は体重が増えてしまう人がいる…そんな報告があるんです。アメリカの大規模試験「APPLES」では、本物のCPAPを6か月使った人は平均0.35kg増えたのに対し、効果のない偽の装置を使った人は逆に0.70kg減っていました。しかも真面目に使うほど増える傾向があり、1晩あたりの使用時間が1時間長いごとに、平均0.42kgの増加と関連していたそうです。原因ははっきりしていませんが、いびきをかくために使っていたエネルギーが減る、安静時の代謝が落ちる、体に水分がたまりやすくなるなど、いくつかの説が挙げられています。とはいえ、これはCPAPをやめていい理由にはなりません。無呼吸を放置するリスクの方がずっと大きいからです。体重の変化が気になる人は、自己判断でマスクを外さず、主治医に相談しながら食事や運動のバランスを一緒に見直していくのがおすすめです。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:CPAP群とシャムCPAP群の体重変化(APPLES試験、6か月間)</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">CPAP群<br><span class="bar-sub">本物の装置を使用</span></span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:50%"></span></span>
+            <span class="bar-value">+0.35kg</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">シャムCPAP群<br><span class="bar-sub">効果のない偽の装置</span></span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:100%"></span></span>
+            <span class="bar-value">-0.70kg</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Quan SF, et al. J Clin Sleep Med. 2013;9(10):989-993(平均体重変化、p=0.001)</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:APPLES試験の基礎データ</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">812人</span>
+            <span class="stat-label">体重データが解析された、6か月間の二重盲検シャム対照試験の参加者数</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">+0.42kg</span>
+            <span class="stat-label">CPAPの使用時間が1晩あたり1時間長いごとに増えた、平均体重増加量</span>
+          </div>
+        </div>
+      </div>
+    `,
+    sources: [
+      { label: "Quan SF, et al. “Impact of Treatment with Continuous Positive Airway Pressure (CPAP) on Weight in Obstructive Sleep Apnea.” J Clin Sleep Med. 2013;9(10):989-993.", url: "https://pubmed.ncbi.nlm.nih.gov/24127141/" },
+      { label: "Sleep Foundation「Before and After CPAP Machine: How Your Body Changes」", url: "https://www.sleepfoundation.org/cpap/before-and-after-cpap-machine-body-changes" }
+    ]
   }
 ];
 
