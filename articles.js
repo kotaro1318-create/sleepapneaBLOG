@@ -4740,6 +4740,47 @@ const ARTICLES = [
       { label: "Quan SF, et al. “Impact of Treatment with Continuous Positive Airway Pressure (CPAP) on Weight in Obstructive Sleep Apnea.” J Clin Sleep Med. 2013;9(10):989-993.", url: "https://pubmed.ncbi.nlm.nih.gov/24127141/" },
       { label: "Sleep Foundation「Before and After CPAP Machine: How Your Body Changes」", url: "https://www.sleepfoundation.org/cpap/before-and-after-cpap-machine-body-changes" }
     ]
+  },
+  {
+    title: "全身が痛む「線維筋痛症」、実は無呼吸が隠れていることが多いって知っていますか",
+    date: "2026-12-19",
+    conclusion: "全身に原因不明の痛みが広がる線維筋痛症の人は、睡眠時無呼吸症候群を合併している割合が平均21%にのぼり、特に女性でその傾向が強いことが分かっています。",
+    body: "「あちこちが痛くてしんどいのに、検査では異常なし」と言われがちな線維筋痛症。実はこの痛みの背景に、睡眠時無呼吸症候群が隠れていることが少なくないんです。2024年に発表された、14件の研究をまとめた解析によると、睡眠時無呼吸のある人のうち平均21%が線維筋痛症も抱えていました。しかも男女差がはっきりしていて、男性では3%程度だったのに対し、女性では23%とかなりの開きがあったそうです。無呼吸のせいで眠りが浅く途切れがちになると、痛みをより強く感じやすい体の状態につながっているのではないかと考えられています。実際、無呼吸のある線維筋痛症の人では、血中酸素が最も下がる場面で、より深く下がっている傾向も報告されているんです。痛みと無呼吸は互いに悪化させ合う関係にあるとも言われていて、いびきや日中の強い疲労感を感じているなら、痛みの治療と並行して、一度CPAPなどの無呼吸治療を検討してみる価値がありそうです。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:睡眠時無呼吸症候群の患者における線維筋痛症の合併率(男女別)</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">男性</span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:13%"></span></span>
+            <span class="bar-value">3%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">女性</span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:100%"></span></span>
+            <span class="bar-value">23%</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:He J, et al. Front Physiol. 2024;15:1394865(14件の研究を統合したメタ解析)</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:メタ解析の基礎データ</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">21%</span>
+            <span class="stat-label">睡眠時無呼吸症候群の患者のうち、線維筋痛症を合併していた割合(全体平均)</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">14件</span>
+            <span class="stat-label">この合併率を算出するために統合された研究の数</span>
+          </div>
+        </div>
+      </div>
+    `,
+    sources: [
+      { label: "He J, Chen M, Huang N, Wang B. “Fibromyalgia in obstructive sleep apnea-hypopnea syndrome: a systematic review and meta-analysis.” Front Physiol. 2024;15:1394865.", url: "https://pubmed.ncbi.nlm.nih.gov/38831795/" },
+      { label: "Sleep Foundation「Fibromyalgia and Sleep」", url: "https://www.sleepfoundation.org/physical-health/fibromyalgia-and-sleep" }
+    ]
   }
 ];
 
