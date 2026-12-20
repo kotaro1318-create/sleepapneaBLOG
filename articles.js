@@ -4781,6 +4781,47 @@ const ARTICLES = [
       { label: "He J, Chen M, Huang N, Wang B. “Fibromyalgia in obstructive sleep apnea-hypopnea syndrome: a systematic review and meta-analysis.” Front Physiol. 2024;15:1394865.", url: "https://pubmed.ncbi.nlm.nih.gov/38831795/" },
       { label: "Sleep Foundation「Fibromyalgia and Sleep」", url: "https://www.sleepfoundation.org/physical-health/fibromyalgia-and-sleep" }
     ]
+  },
+  {
+    title: "CPAPのデータ、気にしすぎていませんか?それ「オルソソムニア」かもしれません",
+    date: "2026-12-20",
+    conclusion: "睡眠の数値を完璧にしようとこだわりすぎることが、かえって不眠を悪化させる「オルソソムニア」という状態があります。",
+    body: "CPAPを使っていると、アプリに表示される「使用時間」や「AHI」の数字が気になって、ついチェックしすぎてしまうことはありませんか?実はこうした睡眠トラッカーのデータに過度にこだわってしまう状態は「オルソソムニア」と呼ばれていて、まだ正式な病名ではないものの、専門家の間で注目され始めているんです。米国睡眠医学会の2025年の調査では、スマートウォッチなどで睡眠を記録している人の実に51%が、良いスコアを出せるかどうかに不安やストレスを感じたことがあると答えました。皮肉なことに、数値を良くしようと意識しすぎるあまり、かえって寝つきが悪くなったり、ベッドにいる時間を無理に延ばしてしまったりすることもあるそうです。CPAPのデータは治療がうまくいっているかの大切な手がかりですが、一喜一憂しすぎず、気になる変化があれば自己判断せずに主治医に相談してみるのがよさそうです。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:睡眠トラッカーの利用率の変化(AASM 2025年調査)</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">2023年</span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:72.9%"></span></span>
+            <span class="bar-value">35%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">2025年</span>
+            <span class="bar-track"><span class="bar-fill" style="width:100%"></span></span>
+            <span class="bar-value">48%</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:AASM「2025 Sleep Prioritization Survey」(米国成人2,007人を対象、6月実施)</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:トラッカー利用と睡眠への不安</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">51%</span>
+            <span class="stat-label">トラッカー利用者のうち、良いスコアを出せるか不安・ストレスを感じたことがある人の割合</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">76%</span>
+            <span class="stat-label">睡眠の問題への不安が原因で、睡眠不足になったことがあると答えた成人の割合</span>
+          </div>
+        </div>
+      </div>
+    `,
+    sources: [
+      { label: "Sleep Foundation「Orthosomnia」", url: "https://www.sleepfoundation.org/orthosomnia" },
+      { label: "American Academy of Sleep Medicine「Sleep tracking and 'sleepmaxxing' change bedtime behaviors — and keep some Americans awake at night」", url: "https://aasm.org/sleep-tracking-and-sleepmaxxing-change-bedtime-behaviors-and-keep-some-americans-awake-at-night/" }
+    ]
   }
 ];
 
