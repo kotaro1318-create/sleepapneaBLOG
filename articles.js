@@ -4822,6 +4822,47 @@ const ARTICLES = [
       { label: "Sleep Foundation「Orthosomnia」", url: "https://www.sleepfoundation.org/orthosomnia" },
       { label: "American Academy of Sleep Medicine「Sleep tracking and 'sleepmaxxing' change bedtime behaviors — and keep some Americans awake at night」", url: "https://aasm.org/sleep-tracking-and-sleepmaxxing-change-bedtime-behaviors-and-keep-some-americans-awake-at-night/" }
     ]
+  },
+  {
+    title: "ナルコレプシーがある人、実は交通事故で入院するリスクが6倍以上あるって知っていますか",
+    date: "2026-12-22",
+    conclusion: "ナルコレプシーがある人は交通事故で入院するリスクが約6.7倍高く、きちんと薬で治療するとそのリスクを下げられる可能性があります。",
+    body: "日中に急に強い眠気に襲われるナルコレプシー、実は「車の運転」にも大きく関わっているんです。台湾で行われた大規模な追跡調査では、ナルコレプシーのある人は交通事故でケガをして入院するリスクが、ない人に比べて約6.7倍も高いという結果が出ました。「ちょっと眠いだけ」と軽く考えがちですが、信号待ちや高速道路の運転中に突然眠り込んでしまうこともあり、本人も気づかないうちに大きな危険にさらされていることがあるんです。しかも診断までに何年もかかることが珍しくなく、ただの居眠りと見過ごされがちな病気でもあります。ただ、この調査では興味深いことに、モダフィニルやメチルフェニデートといった覚醒を促す薬をきちんと使っていた人は、事故で入院するリスクが下がっていたことも分かっています。日中の眠気を「気合いで乗り切ろう」とせず、専門の医療機関で相談し、自分に合った治療を続けることが、自分だけでなく周りの人を守ることにもつながりそうです。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:交通事故による入院リスクの比較(台湾の追跡調査)</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">ナルコレプシーのない人<br><span class="bar-sub">対照群</span></span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:15%"></span></span>
+            <span class="bar-value">1.0倍</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">ナルコレプシーのある人</span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:100%"></span></span>
+            <span class="bar-value">6.7倍</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Tzeng NS, et al. J Clin Sleep Med. 2019;15(6):881-889(交通事故による入院の調整ハザード比、95%信頼区間4.421〜10.231)</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:調査の基礎データ</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">6.7倍</span>
+            <span class="stat-label">ナルコレプシーのある人が交通事故で入院するリスク(対照群との比較、調整ハザード比)</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">14年</span>
+            <span class="stat-label">台湾の医療データベースを用いて追跡した期間(2000〜2013年のコホートを対象)</span>
+          </div>
+        </div>
+      </div>
+    `,
+    sources: [
+      { label: "Tzeng NS, et al. “The risk of hospitalization for motor vehicle accident injury in narcolepsy and the benefits of stimulant use: a nationwide cohort study in Taiwan.” J Clin Sleep Med. 2019;15(6):881-889.", url: "https://pubmed.ncbi.nlm.nih.gov/31138389/" },
+      { label: "Sleep Foundation「Driving, Narcolepsy, and Other Safety Risks」", url: "https://www.sleepfoundation.org/narcolepsy/what-narcolepsy/driving-narcolepsy-and-other-safety-risks" }
+    ]
   }
 ];
 
