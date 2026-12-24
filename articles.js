@@ -4916,6 +4916,59 @@ const ARTICLES = [
       { label: "Grunstein RR, et al. “Retatrutide Once Weekly for Treatment of Obstructive Sleep Apnea.” N Engl J Med. 2026. doi:10.1056/NEJMoa2611477.", url: "https://www.nejm.org/doi/full/10.1056/NEJMoa2611477" },
       { label: "Eli Lilly and Company「What is the impact of retatrutide in patients with obesity or overweight and obstructive sleep apnea?」", url: "https://medical.lilly.com/us/products/answers/what-is-the-impact-of-retatrutide-in-patients-with-obesity-or-overweight-and-obstructive-sleep-apnea-447579" }
     ]
+  },
+  {
+    title: "むずむず脚症候群、実は死亡リスクそのものまで上げているかもしれません",
+    date: "2026-12-24",
+    conclusion: "むずむず脚症候群がある人は、男性で全死亡リスクが約1.3倍、女性では心血管疾患による死亡リスクが約1.4倍高いと、大規模な追跡調査で報告されています。",
+    body: "むずむず脚症候群(RLS)というと、夜に脚がむずむずして眠れない、というイメージが強いかもしれません。でも実は、命そのものにまで関わっている可能性があるんです。米国の医療従事者を8年追跡した調査では、RLSのある男性(18,425人)は、ない人に比べて全死亡リスクが約1.3倍高かったと報告されました。糖尿病や関節炎などの持病がある人を除いて解析すると、リスクはさらに上がったそうです。女性看護師を10年追跡した別の調査でも、RLSのある人は心血管疾患による死亡リスクが約1.4倍高く、診断からの年数が長いほどリスクも上がる傾向が見られました。どちらも「関連がある」ことを示す調査であって、RLSそのものが直接の死因というわけではありません。それでも、脚のむずむずを「ただの癖」と放置せず、鉄分不足のチェックや薬による治療も含め、気になる症状は一度医療機関に相談してみる価値がありそうです。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:むずむず脚症候群(RLS)がある人の死亡リスク(米国の2つの大規模追跡調査)</p>
+        <div class="viz-bars">
+          <p class="bar-group-label">男性・Health Professionals Follow-up Study(18,425人、8年追跡、全死亡)</p>
+          <div class="bar-row">
+            <span class="bar-label">RLSなし</span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:69.9%"></span></span>
+            <span class="bar-value">1.00倍(基準)</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">RLSあり</span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:90.9%"></span></span>
+            <span class="bar-value">1.30倍</span>
+          </div>
+          <p class="bar-group-label">女性・Nurses' Health Study(57,417人、10年追跡、心血管疾患による死亡)</p>
+          <div class="bar-row">
+            <span class="bar-label">RLSなし</span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:69.9%"></span></span>
+            <span class="bar-value">1.00倍(基準)</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">RLSあり</span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:100%"></span></span>
+            <span class="bar-value">1.43倍</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Li Y, et al. Neurology. 2013;81(1):52-59(多変量調整後ハザード比、95%信頼区間1.11〜1.52)/ Li Y, et al. Neurology. 2018;90(2):e135-e141(心血管疾患死亡の多変量調整後ハザード比、95%信頼区間1.02〜2.00)</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:持病のある人を除いた解析では、さらにリスクが上がる</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">1.92倍</span>
+            <span class="stat-label">男性で、糖尿病や関節炎など主な持病がある人を除いて解析した場合の全死亡リスク</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">2.27倍</span>
+            <span class="stat-label">女性で、RLSによくある持病を除いて解析した場合の心血管疾患による死亡リスク</span>
+          </div>
+        </div>
+      </div>
+    `,
+    sources: [
+      { label: "Li Y, et al. “Prospective study of restless legs syndrome and mortality among men.” Neurology. 2013;81(1):52-59.", url: "https://pubmed.ncbi.nlm.nih.gov/23761622/" },
+      { label: "Li Y, et al. “Prospective study of restless legs syndrome and total and cardiovascular mortality among women.” Neurology. 2018;90(2):e135-e141.", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5772151/" }
+    ]
   }
 ];
 
