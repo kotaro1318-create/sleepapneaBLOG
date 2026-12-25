@@ -4969,6 +4969,69 @@ const ARTICLES = [
       { label: "Li Y, et al. “Prospective study of restless legs syndrome and mortality among men.” Neurology. 2013;81(1):52-59.", url: "https://pubmed.ncbi.nlm.nih.gov/23761622/" },
       { label: "Li Y, et al. “Prospective study of restless legs syndrome and total and cardiovascular mortality among women.” Neurology. 2018;90(2):e135-e141.", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5772151/" }
     ]
+  },
+  {
+    title: "CPAPのマスク、実は『どれを着けるか』で効き目まで変わるって知っていますか",
+    date: "2026-12-25",
+    conclusion: "CPAP治療は、口と鼻を覆うフルフェイス型のマスクより鼻だけを覆うタイプの方が、低い圧力で効きやすく、治療後に残る無呼吸も少ないと分かっています。",
+    body: "CPAPは機械の性能だけでなく、実は「マスクの種類」でも効き目が変わってくるんです。鼻だけを覆う鼻マスクや鼻ピロー型に比べ、口と鼻を両方覆うフルフェイス型は、息が口側にも逃げやすく、気道を支えるのに高めの圧力が必要になりがちです。米国睡眠医学会が紹介した358人の後ろ向き研究では、必要な圧力の中央値がフルフェイス型で12cmH2O、鼻ピロー型で11、鼻マスクで10と、マスクの種類だけで差が出ました。治療後に残る無呼吸の回数も、フルフェイス型は1時間あたり11.3回と、鼻マスクの6.4回、鼻ピロー型の6.7回よりはっきり多かったそうです。口呼吸の癖でフルフェイス型を選ぶ人もいますが、「CPAPをつけても眠気が取れない」と感じたら、圧力より先にマスクの種類を見直す価値があるかもしれません。Mayo Clinicも、合うタイプが見つかるまでいくつか試すよう勧めています。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:CPAPマスクの種類別・必要な圧力と残存AHI(358例の後ろ向き研究)</p>
+        <div class="viz-bars">
+          <p class="bar-group-label">治療に必要な圧力の中央値</p>
+          <div class="bar-row">
+            <span class="bar-label">鼻マスク</span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:83.3%"></span></span>
+            <span class="bar-value">10 cmH2O</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">鼻ピロー型</span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:91.7%"></span></span>
+            <span class="bar-value">11 cmH2O</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">フルフェイス型</span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:100%"></span></span>
+            <span class="bar-value">12 cmH2O</span>
+          </div>
+          <p class="bar-group-label">治療後に残る無呼吸(残存AHI、1時間あたり)</p>
+          <div class="bar-row">
+            <span class="bar-label">鼻マスク</span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:56.6%"></span></span>
+            <span class="bar-value">6.4回</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">鼻ピロー型</span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:59.3%"></span></span>
+            <span class="bar-value">6.7回</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">フルフェイス型</span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:100%"></span></span>
+            <span class="bar-value">11.3回</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Deshpande S, et al. J Clin Sleep Med. 2016;12(9):1263-1268(doi:10.5664/jcsm.6128)。2013年7月〜2014年6月にCPAP導入を行った358例の後ろ向き解析、マスクの種類別の圧力中央値と残存AHI(p&lt;0.0001)</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:高い圧力(15 cmH2O以上)が必要になりやすさ</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">約4.5倍</span>
+            <span class="stat-label">フルフェイス型マスクで15cmH2O以上の高圧力が必要になるオッズ(鼻マスク・鼻ピロー型との比較)</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">358例</span>
+            <span class="stat-label">解析の対象となったCPAP導入患者数(Monash Health、オーストラリアの後ろ向き研究)</span>
+          </div>
+        </div>
+      </div>
+    `,
+    sources: [
+      { label: "American Academy of Sleep Medicine. “Study Finds that Oronasal Masks Are Associated with Higher CPAP Pressure Levels than Nasal Masks.”", url: "https://aasm.org/study-finds-that-oronasal-masks-are-associated-with-higher-cpap-pressure-levels-than-nasal-masks/" },
+      { label: "Mayo Clinic. “Which CPAP masks are best for you?”", url: "https://www.mayoclinic.org/diseases-conditions/sleep-apnea/in-depth/cpap-masks/art-20546828" }
+    ]
   }
 ];
 
