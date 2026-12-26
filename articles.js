@@ -5032,6 +5032,47 @@ const ARTICLES = [
       { label: "American Academy of Sleep Medicine. “Study Finds that Oronasal Masks Are Associated with Higher CPAP Pressure Levels than Nasal Masks.”", url: "https://aasm.org/study-finds-that-oronasal-masks-are-associated-with-higher-cpap-pressure-levels-than-nasal-masks/" },
       { label: "Mayo Clinic. “Which CPAP masks are best for you?”", url: "https://www.mayoclinic.org/diseases-conditions/sleep-apnea/in-depth/cpap-masks/art-20546828" }
     ]
+  },
+  {
+    title: "長引くコロナ後遺症、実は無呼吸がある人ほど起こりやすいかもしれません",
+    date: "2026-12-26",
+    conclusion: "新型コロナ感染後に後遺症(ロングCOVID)が残るリスクは、睡眠時無呼吸のある人で最大75%も高くなると報告されています。",
+    body: "新型コロナにかかったあと、咳や倦怠感、ブレインフォグといった症状がなかなか抜けない「ロングCOVID」に悩む人は少なくありません。実はこの後遺症、睡眠時無呼吸(OSA)がある人ほど起こりやすいという報告があるんです。米国立衛生研究所(NIH)主導のRECOVER研究で、約170万人分の電子カルテを解析したところ、OSAのある成人はロングCOVIDになるリスクが最大75%も高かったそうです。女性では男性より影響が大きい傾向もあり、なぜこの関連が起きるのか研究チーム自身も「まだはっきり分かっていない」と認めています。肥満や年齢など、OSAとコロナ重症化に共通するリスク要因が影響している可能性も指摘されているそうです。いびきや日中の眠気に心当たりがある人は、コロナ後の体調不良を「仕方ない」と諦める前に、無呼吸の検査やCPAP治療も選択肢に入れて、一度医療機関に相談してみる価値がありそうです。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:無呼吸がある人の「ロングCOVID」リスク増加(コホート別)</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">N3C<br><span class="bar-sub">成人・約170万人分の電子カルテ</span></span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:100%"></span></span>
+            <span class="bar-value">+75%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">PCORnet(成人)<br><span class="bar-sub">別の医療記録ネットワーク</span></span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:16%"></span></span>
+            <span class="bar-value">+12%</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Mandel HL, et al. SLEEP. 2023;46(9):zsad126(doi:10.1093/sleep/zsad126)。年齢・肥満などの交絡因子を調整後の、無呼吸のない人と比べたロングCOVIDのオッズ増加率</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:性別で見た無呼吸ありの人のロングCOVIDリスク増加(N3Cコホート)</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">+89%</span>
+            <span class="stat-label">女性で無呼吸がある場合のロングCOVIDリスク増加</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">+59%</span>
+            <span class="stat-label">男性で無呼吸がある場合のロングCOVIDリスク増加</span>
+          </div>
+        </div>
+      </div>
+    `,
+    sources: [
+      { label: "NHLBI「Obstructive sleep apnea associated with increased risks for long COVID」", url: "https://www.nhlbi.nih.gov/news/2023/obstructive-sleep-apnea-associated-increased-risks-long-covid" },
+      { label: "Mandel HL, et al. “Risk of post-acute sequelae of SARS-CoV-2 infection associated with pre-COVID obstructive sleep apnea diagnoses.” SLEEP (PMC)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10485569" }
+    ]
   }
 ];
 
