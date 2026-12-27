@@ -5073,6 +5073,52 @@ const ARTICLES = [
       { label: "NHLBI「Obstructive sleep apnea associated with increased risks for long COVID」", url: "https://www.nhlbi.nih.gov/news/2023/obstructive-sleep-apnea-associated-increased-risks-long-covid" },
       { label: "Mandel HL, et al. “Risk of post-acute sequelae of SARS-CoV-2 infection associated with pre-COVID obstructive sleep apnea diagnoses.” SLEEP (PMC)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10485569" }
     ]
+  },
+  {
+    title: "その心電図、実はAIが無呼吸まで見つけてくれる時代になったかもしれません",
+    date: "2026-12-27",
+    conclusion: "ふだんの健康診断で撮る心電図をAIで解析するだけで睡眠時無呼吸を見つけられ、特に女性でその精度が高いことが分かりました。",
+    body: "睡眠時無呼吸の検査というと、電極だらけの機械を一晩つけて泊まる「ポリソムノグラフィー」を思い浮かべる人が多いかもしれません。でも実は、健康診断で撮るふだんの心電図(ECG)だけから無呼吸を見つけられるかもしれないんです。米国メイヨークリニックのチームは、睡眠検査も受けた11,299人分の心電図をAIに学習させ、無呼吸の有無を判定するモデルを作りました。判別の精度を表すAUCは全体で0.80でしたが、性別で分けると女性で0.82、男性で0.73と女性の方が見分けやすかったそうです。女性の参加者は男性より若く無呼吸も軽めだったのに、この結果だったというから驚きです。研究者は、無呼吸が心臓に与える影響が女性でより心電図に表れやすいのではと見ています。症状が分かりにくく見逃されがちな女性も、心電図から気づけるなら検査のハードルが下がりそうです。気になるいびきや眠気が続くなら、医療機関に相談してみる価値がありそうです。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:AI心電図モデルによる無呼吸判定の精度(AUC、全体・女性・男性別)</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">全体</span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:97.6%"></span></span>
+            <span class="bar-value">AUC 0.80</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">女性</span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:100%"></span></span>
+            <span class="bar-value">AUC 0.82</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">男性</span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:89%"></span></span>
+            <span class="bar-value">AUC 0.73</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Covassin N, et al. JACC Adv. 2025;4(10 Part 2):102139(doi:10.1016/j.jacadv.2025.102139)。睡眠検査も受けていたメイヨークリニック受診者11,299人分の12誘導心電図を用いた深層学習モデルの判別性能(AUC)、性別サブグループ解析</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:AIモデル全体の判定性能</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">11,299人</span>
+            <span class="stat-label">解析対象となった、心電図と睡眠検査の両方を受けていたメイヨークリニック受診者数</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">73.7%</span>
+            <span class="stat-label">モデル全体の正解率(感度77.0%、特異度68.6%)</span>
+          </div>
+        </div>
+      </div>
+    `,
+    sources: [
+      { label: "Covassin N, et al. “Deep Neural Network Algorithm Using the Electrocardiogram for Detection of Obstructive Sleep Apnea.” JACC: Advances. 2025;4(10 Part 2):102139.", url: "https://www.jacc.org/doi/10.1016/j.jacadv.2025.102139" },
+      { label: "Mayo Clinic「Mayo Clinic Cardiovascular Medicine artificial intelligence group's researchers develop AI-ECG to detect obstructive sleep apnea」", url: "https://www.mayoclinic.org/medical-professionals/cardiovascular-diseases/news/mayo-clinic-cardiovascular-medicine-artificial-intelligence-groups-researchers-develop-ai-ecg-to-detect-obstructive-sleep-apnea/mac-20594007" }
+    ]
   }
 ];
 
