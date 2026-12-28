@@ -5119,6 +5119,46 @@ const ARTICLES = [
       { label: "Covassin N, et al. “Deep Neural Network Algorithm Using the Electrocardiogram for Detection of Obstructive Sleep Apnea.” JACC: Advances. 2025;4(10 Part 2):102139.", url: "https://www.jacc.org/doi/10.1016/j.jacadv.2025.102139" },
       { label: "Mayo Clinic「Mayo Clinic Cardiovascular Medicine artificial intelligence group's researchers develop AI-ECG to detect obstructive sleep apnea」", url: "https://www.mayoclinic.org/medical-professionals/cardiovascular-diseases/news/mayo-clinic-cardiovascular-medicine-artificial-intelligence-groups-researchers-develop-ai-ecg-to-detect-obstructive-sleep-apnea/mac-20594007" }
     ]
+  },
+  {
+    title: "高齢者の無呼吸、実は「眠気」じゃなく「物忘れ」や「転倒」で気づかれるのかもしれません",
+    date: "2026-12-28",
+    conclusion: "高齢者の睡眠時無呼吸は「日中の眠気」より疲労感や物忘れ、転倒として現れやすく、AHIの数値だけで治療の要否を決めるべきではないという提言が出ました。",
+    body: "睡眠時無呼吸というと「いびきをかいて昼間に猛烈に眠くなる」イメージが強いかもしれません。でも実はこのイメージ、高齢者にはあまり当てはまらないことがあるんです。米ワシントン大学とマーシャル大学の研究者らが専門誌『Sleep Medicine Reviews』に発表したレビューによると、高齢者の無呼吸は典型的な日中の眠気として現れにくく、むしろ疲労感や不眠、物忘れのような認知機能の変化、繰り返す転倒、気分の落ち込みという形で表れやすいそうです。夜間の低酸素や炎症、ホルモンの変化が積み重なり、フレイルを進めてしまう可能性もあるとのこと。だからこそ著者らは、治療を始めるかを無呼吸低呼吸指数(AHI)の数値だけで判断せず、本人のつらさや生活機能、フレイルの程度、希望まで含めて考えるべきだと提言しています。高齢のご家族の「なんだか元気がない」も、無呼吸のサインかもしれません。気になるときは医療機関に相談してみてください。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">表:睡眠時無呼吸の現れ方(若中年層と高齢者の違い)</p>
+        <div class="viz-table-wrap">
+          <table class="viz-table">
+            <thead>
+              <tr><th>世代</th><th>よくある現れ方</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>若中年層</td><td>強い日中の眠気、大きないびき</td></tr>
+              <tr><td>高齢者</td><td>疲労感、不眠、物忘れ、繰り返す転倒、気分の落ち込み</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="viz-note">出典:Pengo MF, et al. “OSA in the aging population: Diagnostic and therapeutic considerations.” Sleep Medicine Reviews. 2026;86:102247 の内容を伝える大学発表資料をもとに作成</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:提言のポイント</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">AHIだけに頼らない</span>
+            <span class="stat-label">治療判断は症状のつらさ・生活機能・フレイルの程度・本人の希望も合わせて検討すべきだと提言</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">高齢者・フレイル層</span>
+            <span class="stat-label">臨床試験で十分に対象になっていないとして、今後はこうした層を組み入れた研究が必要だと指摘</span>
+          </div>
+        </div>
+      </div>
+    `,
+    sources: [
+      { label: "UW Medicine Newsroom「Different approach to sleep apnea needed for older adults」", url: "https://newsroom.uw.edu/news-releases/different-approach-to-sleep-apnea-needed-for-older-adults" },
+      { label: "Marshall University Joan C. Edwards School of Medicine「International research team calls for age-specific approach to sleep apnea in older adults」", url: "https://jcesom.marshall.edu/news/musom-news/international-research-team-calls-for-age-specific-approach-to-sleep-apnea-in-older-adults/" }
+    ]
   }
 ];
 
