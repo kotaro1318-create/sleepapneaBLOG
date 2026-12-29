@@ -5159,6 +5159,46 @@ const ARTICLES = [
       { label: "UW Medicine Newsroom「Different approach to sleep apnea needed for older adults」", url: "https://newsroom.uw.edu/news-releases/different-approach-to-sleep-apnea-needed-for-older-adults" },
       { label: "Marshall University Joan C. Edwards School of Medicine「International research team calls for age-specific approach to sleep apnea in older adults」", url: "https://jcesom.marshall.edu/news/musom-news/international-research-team-calls-for-age-specific-approach-to-sleep-apnea-in-older-adults/" }
     ]
+  },
+  {
+    title: "どうしても朝起きられない「夜型」、実は体内時計のタイプによって2つに分かれているって知っていますか",
+    date: "2026-12-29",
+    conclusion: "朝起きられない「夜型」の睡眠相後退障害には体内時計そのものが遅れているタイプと生活習慣で夜更かしが定着しただけのタイプがあり、見分けて対応する必要があると指摘されています。",
+    body: "夜更かしして朝起きられないと、本人の「だらしなさ」のように見られがちです。でも実はこれ、体内時計がずれる「睡眠相後退障害(DSWPD)」という立派な睡眠障害かもしれません。2026年の専門誌『Sleep Medicine Reviews』のレビューによると、この病気には大きく2タイプあるそうです。一つは体内時計そのものが後ろにずれ、メラトニン分泌も深夜にずれ込むタイプ。もう一つは体内時計はほぼ正常なのに、習慣で夜更かしが定着し後に引けなくなっているタイプです。原因が違えば効く対応も変わり、前者には体内時計を前に動かす治療、後者には生活習慣の立て直しが中心になると考えられています。The Sleep Foundationも、起床後すぐの高照度光やタイミングを合わせたメラトニンを助けになる方法として挙げています。「ただの夜型」で片付けず支障が出ているなら、睡眠専門の医療機関に相談してみる価値がありそうです。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">表:睡眠相後退障害(DSWPD)の2つのタイプ</p>
+        <div class="viz-table-wrap">
+          <table class="viz-table">
+            <thead>
+              <tr><th>タイプ</th><th>特徴</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>体内時計そのものが遅れているタイプ</td><td>メラトニン分泌のタイミングも深夜〜明け方にずれ込む、慢性的な位相後退</td></tr>
+              <tr><td>体内時計は正常だが夜更かしが定着したタイプ</td><td>スマホ・ゲーム・仕事など行動的な要因で入眠が遅れ、そのまま固定化</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="viz-note">出典:Micic G, et al. “Understanding delayed sleep-wake phase disorder (DSWPD): Mechanisms, comorbidities, and evolving approaches to diagnosis and treatment.” Sleep Medicine Reviews. 2026;86:102240(doi:10.1016/j.smrv.2026.102240)</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:主な対応策</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">朝の高照度光</span>
+            <span class="stat-label">起床後1〜2時間以内に明るい光を浴びると、体内時計を前に進めやすいとされる</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">タイミングを合わせたメラトニン</span>
+            <span class="stat-label">眠気の出る時間帯に合わせて少量を服用する方法が主な治療として挙げられている</span>
+          </div>
+        </div>
+      </div>
+    `,
+    sources: [
+      { label: "Micic G, et al. “Understanding delayed sleep-wake phase disorder (DSWPD): Mechanisms, comorbidities, and evolving approaches to diagnosis and treatment.” Sleep Medicine Reviews. 2026;86:102240.", url: "https://doi.org/10.1016/j.smrv.2026.102240" },
+      { label: "The Sleep Foundation「Delayed Sleep-Wake Phase Syndrome」", url: "https://www.sleepfoundation.org/circadian-rhythm-sleep-disorders/delayed-sleep-wake-phase-syndrome" }
+    ]
   }
 ];
 
