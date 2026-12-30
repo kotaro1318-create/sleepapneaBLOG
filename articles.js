@@ -5199,6 +5199,40 @@ const ARTICLES = [
       { label: "Micic G, et al. “Understanding delayed sleep-wake phase disorder (DSWPD): Mechanisms, comorbidities, and evolving approaches to diagnosis and treatment.” Sleep Medicine Reviews. 2026;86:102240.", url: "https://doi.org/10.1016/j.smrv.2026.102240" },
       { label: "The Sleep Foundation「Delayed Sleep-Wake Phase Syndrome」", url: "https://www.sleepfoundation.org/circadian-rhythm-sleep-disorders/delayed-sleep-wake-phase-syndrome" }
     ]
+  },
+  {
+    title: "体重のせいだと思っていたその無呼吸、実は『遺伝子』も関係しているかもしれません",
+    date: "2026-12-30",
+    conclusion: "睡眠時無呼吸症候群は肥満だけが原因ではなく、147個ものリスク遺伝子領域が関わる遺伝的な体質も発症に影響していることが大規模な遺伝子解析で分かりました。",
+    body: "「太っているから無呼吸になった」と思われがちですが、それだけでは説明がつかないケースも多いようです。2026年にQIMR Berghoferなどの国際チームが発表した大規模な遺伝子解析では、世界各国の160万人以上のデータを調べ、睡眠時無呼吸症候群に関わる遺伝子領域が147個見つかり、うち141個はこれまで知られていなかったものでした。しかも体重に関する遺伝的な影響を差し引いても、39個の領域が独立して無呼吸のリスクと関係していたそうです。研究チームによると、脳が睡眠や呼吸、覚醒のリズムを調整する仕組みそのものに、生まれつきの個人差が関わっている可能性があるとのこと。さらに無呼吸のなりやすさは、うつ病やADHD、2型糖尿病、慢性的な痛みとも遺伝的なつながりがあることが分かりました。「痩せているから大丈夫」と安心せず、いびきや眠気が気になるなら、医療機関で相談してみる価値はありそうです。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:大規模遺伝子解析で分かったこと</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">147個</span>
+            <span class="stat-label">睡眠時無呼吸症候群に関わると分かった遺伝子領域の数(うち141個は新発見)</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">39個</span>
+            <span class="stat-label">体重に関する遺伝的影響を除いても独立してリスクと関係していた領域の数</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">約160万人</span>
+            <span class="stat-label">解析対象となった参加者数(うち23万人超が無呼吸のある人)</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">16%</span>
+            <span class="stat-label">遺伝的な体質で説明できるとされたリスクの割合(SNPヘリタビリティ)</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:García-Marín LM, et al. “Genome-wide analysis in over 1.6 million participants uncovers 147 loci associated with obstructive sleep apnoea.” medRxiv preprint, 2025(Nature Genetics掲載予定)</p>
+      </div>
+    `,
+    sources: [
+      { label: "García-Marín LM, et al. “Genome-wide analysis in over 1.6 million participants uncovers 147 loci associated with obstructive sleep apnoea.” medRxiv preprint.", url: "https://www.medrxiv.org/content/10.1101/2025.11.08.25339824.full.pdf" },
+      { label: "Scimex「Largest sleep apnoea genetics study uncovers risk factors beyond body weight」(QIMR Berghofer発表の研究リリース)", url: "https://www.scimex.org/newsfeed/largest-sleep-apnoea-genetics-study-uncovers-risk-factors-beyond-body-weight" }
+    ]
   }
 ];
 
