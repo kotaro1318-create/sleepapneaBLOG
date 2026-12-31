@@ -5233,6 +5233,52 @@ const ARTICLES = [
       { label: "García-Marín LM, et al. “Genome-wide analysis in over 1.6 million participants uncovers 147 loci associated with obstructive sleep apnoea.” medRxiv preprint.", url: "https://www.medrxiv.org/content/10.1101/2025.11.08.25339824.full.pdf" },
       { label: "Scimex「Largest sleep apnoea genetics study uncovers risk factors beyond body weight」(QIMR Berghofer発表の研究リリース)", url: "https://www.scimex.org/newsfeed/largest-sleep-apnoea-genetics-study-uncovers-risk-factors-beyond-body-weight" }
     ]
+  },
+  {
+    title: "無呼吸の重さが同じでも、実は症状のタイプで3つの『顔』に分かれているって知っていますか",
+    date: "2026-12-31",
+    conclusion: "睡眠時無呼吸症候群は無呼吸低呼吸指数(AHI)が同じくらいでも、症状の出方で「過眠型」「睡眠が乱れるタイプ」「無症状型」という3つのタイプに分かれることが研究で分かっています。",
+    body: "「無呼吸の回数(AHI)が重い=つらい症状も重い」とは限らないようです。アイスランドの大規模コホート(新規診断の中等度〜重度OSA患者822人)を使った2014年の研究で、無呼吸の重さがほぼ同じでも、強い眠気が目立つ「過眠型」、不眠のように眠りそのものが乱れる「睡眠が乱れるタイプ」、ほとんど症状を感じない「無症状型」という3つのグループに分かれることが分かりました。割合はおよそ、睡眠が乱れるタイプが33%、無症状型が29%、過眠型が38%だったそうです。2025年の総説によると、この3タイプはその後、世界各国の複数のコホートでも繰り返し確認されているとのこと。タイプごとに高血圧や心血管疾患の合併率、CPAPの続けやすさまで違うとみられています。AHIの数字だけで「軽い」と決めつけず、感じている症状も合わせて医療機関に伝えることが、自分に合った治療を見つける近道になるかもしれません。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:症状別の3タイプの内訳(アイスランド睡眠時無呼吸コホート、n=822)</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">睡眠が乱れるタイプ</span>
+            <span class="bar-track"><span class="bar-fill" style="width:86.8%"></span></span>
+            <span class="bar-value">33%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">無症状型</span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:76.3%"></span></span>
+            <span class="bar-value">29%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">過眠型</span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:100%"></span></span>
+            <span class="bar-value">38%</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Ye L, et al. Eur Respir J. 2014;44(6):1600-1607(doi:10.1183/09031936.00032314)。3タイプ間でAHIや性別、BMIに有意差はなかったと報告されている</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:この分類が意味すること</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">世界各国で再現</span>
+            <span class="stat-label">2025年の総説によると、この3タイプはその後、複数国のコホートで繰り返し確認されている</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">合併症・治療継続にも差</span>
+            <span class="stat-label">タイプによって高血圧・心血管疾患の合併率やCPAPの続けやすさが異なるとみられている</span>
+          </div>
+        </div>
+      </div>
+    `,
+    sources: [
+      { label: "Ye L, Pien GW, Ratcliffe SJ, et al. “The different clinical faces of obstructive sleep apnoea: a cluster analysis.” Eur Respir J. 2014;44(6):1600-1607. doi:10.1183/09031936.00032314.", url: "https://doi.org/10.1183/09031936.00032314" },
+      { label: "“Clinical Phenotypes of Obstructive Sleep Apnea: A Decade of Evidence Toward Personalized Management.” Pathophysiology. 2025;33(1):2. doi:10.3390/pathophysiology33010002.", url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12821736/" }
+    ]
   }
 ];
 
