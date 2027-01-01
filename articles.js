@@ -5279,6 +5279,52 @@ const ARTICLES = [
       { label: "Ye L, Pien GW, Ratcliffe SJ, et al. “The different clinical faces of obstructive sleep apnoea: a cluster analysis.” Eur Respir J. 2014;44(6):1600-1607. doi:10.1183/09031936.00032314.", url: "https://doi.org/10.1183/09031936.00032314" },
       { label: "“Clinical Phenotypes of Obstructive Sleep Apnea: A Decade of Evidence Toward Personalized Management.” Pathophysiology. 2025;33(1):2. doi:10.3390/pathophysiology33010002.", url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12821736/" }
     ]
+  },
+  {
+    title: "子どものADHD、実はむずむず脚症候群も一緒に抱えていることが多いって知っていますか",
+    date: "2027-01-01",
+    conclusion: "注意欠如・多動症(ADHD)のある子どもは、そうでない子どもよりむずむず脚症候群(RLS)を高い割合で併せ持つことが、複数の研究で確認されています。",
+    body: "注意欠如・多動症(ADHD)のある子どもを診察すると、脚のむずむず感や「じっとしていられない」という訴えが、実はADHDの症状だけでなく「むずむず脚症候群(RLS)」という別の病気のサインであることが珍しくないそうです。2025年にまとめられた系統的レビューによると、ADHDのある子どもや青年のうちRLSを併せ持つ割合は研究によって11〜54%とばらつきがあるものの、ADHDのない子どもより明らかに高い傾向が繰り返し報告されています。トルコの87人を対象にした研究では約3人に1人がRLSを併発し、RLSのある子どもは鉄欠乏も目立って多かったとのことです。2024年の遺伝統計を使った研究でも、ADHDがRLSを引き起こす側である可能性が示されました。夜になるとやたら脚を動かしたがる、寝つきが悪いといった様子が続くなら、ADHDの治療だけで片付けず、睡眠や鉄の状態も医療機関で相談してみる価値があるかもしれません。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:ADHDの子どもにおけるRLSの併存率</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">11〜54%</span>
+            <span class="stat-label">ADHDのある子ども・青年がRLSも併せ持つ割合(2025年の系統的レビュー、9件の研究より)</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">約3人に1人</span>
+            <span class="stat-label">トルコの87人のADHD児を対象にした調査でRLSが確認された割合(33.3%)</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">OR 1.20</span>
+            <span class="stat-label">ADHDがRLS発症の原因側である可能性を示した遺伝統計解析の結果(2024年)</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Ghayad T, et al. Clocks Sleep. 2025;7(3):50. doi:10.3390/clockssleep7030050</p>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:ADHD児における鉄欠乏の割合(RLSの有無別、トルコの研究)</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">RLSあり</span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:100%"></span></span>
+            <span class="bar-value">20.7%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">RLSなし</span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:8.2%"></span></span>
+            <span class="bar-value">1.7%</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Oner P, et al. Tohoku J Exp Med. 2007;213(3):269-276(ADHD児87人、p=0.005)</p>
+      </div>
+    `,
+    sources: [
+      { label: "Ghayad T, Mungo A, Hein M. “Prevalence and Clinical Impact of Restless Legs Syndrome in Pediatric Populations with Attention-Deficit/Hyperactivity Disorder: A Systematic Review.” Clocks Sleep. 2025;7(3):50. doi:10.3390/clockssleep7030050.", url: "https://doi.org/10.3390/clockssleep7030050" },
+      { label: "Xiao G, Shi H, Lan Q, et al. “Association among attention-deficit hyperactivity disorder, restless legs syndrome, and peripheral iron status: a two-sample Mendelian randomization study.” Front Psychiatry. 2024;15:1310259.", url: "https://doi.org/10.3389/fpsyt.2024.1310259" }
+    ]
   }
 ];
 
