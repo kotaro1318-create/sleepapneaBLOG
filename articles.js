@@ -5325,6 +5325,51 @@ const ARTICLES = [
       { label: "Ghayad T, Mungo A, Hein M. “Prevalence and Clinical Impact of Restless Legs Syndrome in Pediatric Populations with Attention-Deficit/Hyperactivity Disorder: A Systematic Review.” Clocks Sleep. 2025;7(3):50. doi:10.3390/clockssleep7030050.", url: "https://doi.org/10.3390/clockssleep7030050" },
       { label: "Xiao G, Shi H, Lan Q, et al. “Association among attention-deficit hyperactivity disorder, restless legs syndrome, and peripheral iron status: a two-sample Mendelian randomization study.” Front Psychiatry. 2024;15:1310259.", url: "https://doi.org/10.3389/fpsyt.2024.1310259" }
     ]
+  },
+  {
+    title: "マウスピース治療、実は「自宅の無呼吸検査」のデータだけで効きそうな人が分かるかもしれません",
+    date: "2027-01-02",
+    conclusion: "自宅で受ける簡易的な睡眠検査のデータを分析するだけで、マウスピース治療が効きやすい人をあらかじめ見分けられる可能性があることが、6500人超の分析で示されました。",
+    body: "無呼吸の治療でCPAPの次によく使われるのが、顎を少し前に出した状態で固定するマウスピース型の装置(口腔内装置)です。ただ誰にでも効くわけではなく、「つけてみたけど数値があまり変わらなかった」という人も一定数いるのが悩みどころでした。2026年にオーストラリアの研究チームが発表した論文では、自宅で受ける簡易的な睡眠検査のデータ―酸素の下がり方や覚醒のしやすさなど―だけを使って、無呼吸の原因となっている体質のタイプを推定するモデルを、6514人分のデータに当てはめました。その結果、約6割の人に「気道の形」以外の原因(覚醒閾値の低さなど)が関わっていると推定され、さらに全体の59.4%がマウスピース治療に良い反応を示すと予測されたそうです。まだ実際の治療結果との照合はこれからの段階ですが、CPAPが合わない人にとって装着前から相性の目安が分かるようになれば、治療選びの「ガチャ」感がぐっと減るかもしれません。",
+    visual: `
+      <div class="viz">
+        <p class="viz-title">図:研究の基礎データ</p>
+        <div class="viz-stats">
+          <div class="stat-tile">
+            <span class="stat-value">6,514人</span>
+            <span class="stat-label">解析対象となった在宅睡眠検査のデータ数(AHI 5以上)</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">62%</span>
+            <span class="stat-label">気道の形以外の原因(覚醒閾値の低さなど)が1つ以上見られた人の割合</span>
+          </div>
+          <div class="stat-tile">
+            <span class="stat-value">49歳</span>
+            <span class="stat-label">対象者の平均年齢(男性61%、平均BMI 31.2)</span>
+          </div>
+        </div>
+      </div>
+      <div class="viz">
+        <p class="viz-title">図:マウスピース治療への反応予測の内訳</p>
+        <div class="viz-bars">
+          <div class="bar-row">
+            <span class="bar-label">良い反応が<br><span class="bar-sub">予測された人</span></span>
+            <span class="bar-track"><span class="bar-fill fill-calm" style="width:100%"></span></span>
+            <span class="bar-value">59.4%</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">反応が<br><span class="bar-sub">予測されなかった人</span></span>
+            <span class="bar-track"><span class="bar-fill fill-warn" style="width:68.4%"></span></span>
+            <span class="bar-value">40.6%</span>
+          </div>
+        </div>
+        <p class="viz-note">出典:Manners J, et al. Respirology. 2026(在宅睡眠検査データのみに基づく推定モデルによる予測。実際の治療効果との照合は今後の課題)</p>
+      </div>
+    `,
+    sources: [
+      { label: "Manners J, Dutta R, Levendowski DJ, Eckert DJ. “Scalable Sleep Apnoea Endotype Profiling and Estimated Oral Appliance Treatment Response in a Large Clinical Cohort.” Respirology. 2026.", url: "https://pubmed.ncbi.nlm.nih.gov/43026159" },
+      { label: "Flinders University「Home sleep studies could take guesswork out of obstructive sleep apnoea treatment」", url: "https://news.flinders.edu.au/blog/2026/12/08/home-sleep-studies-could-take-guesswork-out-of-obstructive-sleep-apnoea-treatment/" }
+    ]
   }
 ];
 
